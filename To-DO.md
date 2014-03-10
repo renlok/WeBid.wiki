@@ -2,10 +2,13 @@
 - Add error handler function to db class
 - Convert all admin options that should be change to be stored as bool values
 - Give admin a BIG RED WARNING when they set fees but dont set anyway for users to pay
+- look into changing emails, make them editable via admin, do we really need html/text option now?
+- make site work with javascript disabled
+
 
 BUGS
+
 2. There is no way to pay multiple invoices at once. Neither is there a way for a seller to send an invoice.
 It is essential that sellers be able to send/update invoices in the event that they combine shipping charges for multiple purchases.
 
-I have found lots of bugs with Buy Now feature
-2. When I'm setup my auction, and set start price = buy now price, system shows that buy now price can not be lower than start price. But, in fact, its equal, not lower.
+I have found lots of bugs with Buy Now feature: When I'm setup my auction, and set start price = buy now price, system shows that buy now price can not be lower than start price. But, in fact, its equal, not lower.
