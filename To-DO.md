@@ -4,6 +4,7 @@
 - Give admin a BIG RED WARNING when they set fees but dont set anyway for users to pay
 - look into changing emails, make them editable via admin, do we really need html/text option now?
 - make site work with javascript disabled
+- clean up membertypes the code for them is horrible
 
 
 BUGS
