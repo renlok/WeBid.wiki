@@ -7,6 +7,7 @@
 - clean up membertypes the code for them is horrible
 - Remember language change made while logged out after you log in
 - add more/better anti-spam tools
+- have a method to deal with invoices if auction has been deleted
 
 
 BUGS
