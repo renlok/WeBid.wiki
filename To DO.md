@@ -10,6 +10,8 @@
 - have a method to deal with invoices if auction has been deleted
 - ability to edit gallery in admin
 - ability to add auctions and users in admin
+- make a list of all inputs that should be consistently cleaned and make sure they all are
+- make sure ctime() is used instead of time() when needed
 
 BUGS
 
