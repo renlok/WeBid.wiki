@@ -12,6 +12,7 @@
 - ability to add auctions and users in admin
 - make a list of all inputs that should be consistently cleaned and make sure they all are
 - make sure ctime() is used instead of time() when needed
+- SEO friendly URLs
 
 BUGS
 
