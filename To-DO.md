@@ -15,6 +15,8 @@
 - When going to pay for an item and no payment gateways have been setup by buyer dont just give them a blank page (http://www.webidsupport.com/forums/showthread.php?8203-Ok-enough-of-this!)
 - group items you need to pay for by seller + give option to pay for all
 - ability to translate countries (http://www.webidsupport.com/forums/showthread.php?7872-Countries-list-translation&p=39598&viewfull=1#post39598)
+- add option for users to follow other users + get emails each time they add a listing
+- add option for admin to be notified each time something is listed
 - SEO friendly URLs
 
 BUGS
