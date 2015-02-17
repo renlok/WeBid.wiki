@@ -19,6 +19,9 @@
 - add option for admin to be notified each time something is listed
 - SEO friendly URLs
 
+http://www.webidsupport.com/forums/showthread.php?8034-Buy-now-only-with-multiple-items-progress
+http://www.webidsupport.com/forums/showthread.php?8109-New-Admin-Email-Settings
+
 BUGS
 
 2. There is no way to pay multiple invoices at once. Neither is there a way for a seller to send an invoice.
