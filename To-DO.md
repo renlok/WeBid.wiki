@@ -14,6 +14,7 @@
 - make sure ctime() is used instead of time() when needed
 - When going to pay for an item and no payment gateways have been setup by buyer dont just give them a blank page (http://www.webidsupport.com/forums/showthread.php?8203-Ok-enough-of-this!)
 - group items you need to pay for by seller + give option to pay for all
+- ability to translate languages
 - SEO friendly URLs
 
 BUGS
