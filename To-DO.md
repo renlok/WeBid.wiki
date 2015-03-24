@@ -21,9 +21,8 @@
 - option to edit VAT % in admin (order_print.php)
 - **option to report an auction**
 
-http://www.webidsupport.com/forums/showthread.php?8034-Buy-now-only-with-multiple-items-progress
-http://www.webidsupport.com/forums/showthread.php?8109-New-Admin-Email-Settings
-http://www.webidsupport.com/forums/showthread.php?7777-WeBid-1-1-1-Fixes-amp-Bug-Fixes/page3 (done pages 1 - 3)
+- http://www.webidsupport.com/forums/showthread.php?8034-Buy-now-only-with-multiple-items-progress
+- http://www.webidsupport.com/forums/showthread.php?7777-WeBid-1-1-1-Fixes-amp-Bug-Fixes/page5
 
 BUGS
 
