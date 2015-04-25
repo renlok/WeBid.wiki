@@ -1,7 +1,6 @@
 - Convert all mysql_ to use db class
 - Add error handler function to db class
 - Convert all admin options that should be change to be stored as bool values
-- Give admin a BIG RED WARNING when they set fees but dont set anyway for users to pay
 - look into changing emails, make them editable via admin, do we really need html/text option now?
 - make site work with javascript disabled
 - clean up membertypes the code for them is horrible
@@ -11,7 +10,7 @@
 - ability to edit gallery in admin
 - ability to add auctions and users in admin
 - make a list of all inputs that should be consistently cleaned and make sure they all are
-- make sure ctime() is used instead of time() when needed
+- make sure ctime() is used instead of time() when needed - times should be stored in time() format but displayed in ctime()
 - When going to pay for an item and no payment gateways have been setup by buyer dont just give them a blank page (http://www.webidsupport.com/forums/showthread.php?8203-Ok-enough-of-this!)
 - group items you need to pay for by seller + give option to pay for all
 - ability to translate countries (http://www.webidsupport.com/forums/showthread.php?7872-Countries-list-translation&p=39598&viewfull=1#post39598) && move cache file to cache folder no language
