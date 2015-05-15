@@ -18,7 +18,7 @@
 - add option for users to follow other users + get emails each time they add a listing
 - add option for admin to be notified each time something is listed
 - SEO friendly URLs
-- option to edit VAT % in admin (order_print.php), option to set vat for fees
+- option to edit VAT % in admin (order_print.php)
 - option for admins to be notified if a user registers that meets curtain criteria
 - **option to report an auction**
 
