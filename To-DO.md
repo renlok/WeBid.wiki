@@ -19,7 +19,7 @@
 - add option for admin to be notified each time something is listed
 - SEO friendly URLs
 - option to edit VAT % in admin (order_print.php)
-- option for admins to be notified if a user registers
+- option for admins to be notified if a user registers that meets curtain criteria
 - **option to report an auction**
 
 - http://www.webidsupport.com/forums/showthread.php?8034-Buy-now-only-with-multiple-items-progress
