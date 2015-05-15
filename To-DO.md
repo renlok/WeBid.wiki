@@ -20,6 +20,7 @@
 - SEO friendly URLs
 - option to edit VAT % in admin (order_print.php)
 - **option to report an auction**
+- option for admins to be notified if a user registers
 
 - http://www.webidsupport.com/forums/showthread.php?8034-Buy-now-only-with-multiple-items-progress
 - http://www.webidsupport.com/forums/showthread.php?7777-WeBid-1-1-1-Fixes-amp-Bug-Fixes/page5
