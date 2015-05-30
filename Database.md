@@ -1,2563 +1,4215 @@
 
-<!--
-Table structure for `webid_accesseshistoric`
--->
-
-{| class="wikitable" style="text-align:center;"
-|+'''webid_accesseshistoric'''
-|-
-! Type
- | char(2)
- | char(4)
- | int(11)
- | int(11)
- | int(11)
-|-
-! Null
- | NO
- | NO
- | NO
- | NO
- | NO
-|-
-! Default
- | 
- | 
- | 0
- | 0
- | 0
-|-
-! Extra
- | 
- | 
- | 
- | 
- | 
-|}
-
-
-<!--
-Table structure for `webid_accounts`
--->
-
-{| class="wikitable" style="text-align:center;"
-|+'''webid_accounts'''
-|-
-! Type
- | int(7)
- | varchar(20)
- | tinytext
- | text
- | varchar(15)
- | varchar(16)
- | double(6,2)
- | int(3)
- | int(2)
- | int(2)
- | int(4)
-|-
-! Null
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
-|-
-! Default
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
-|-
-! Extra
- | auto_increment
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
-|}
-
-
-<!--
-Table structure for `webid_adminusers`
--->
-
-{| class="wikitable" style="text-align:center;"
-|+'''webid_adminusers'''
-|-
-! Type
- | int(11)
- | varchar(32)
- | varchar(60)
- | varchar(5)
- | varchar(8)
- | varchar(14)
- | int(2)
- | text
-|-
-! Null
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | YES
-|-
-! Default
- | 
- | 
- | 
- | 
- | 
- | 
- | 0
- | 
-|-
-! Extra
- | auto_increment
- | 
- | 
- | 
- | 
- | 
- | 
- | 
-|}
-
-
-<!--
-Table structure for `webid_auccounter`
--->
-
-{| class="wikitable" style="text-align:center;"
-|+'''webid_auccounter'''
-|-
-! Type
- | int(11)
- | int(11)
-|-
-! Null
- | NO
- | NO
-|-
-! Default
- | 0
- | 0
-|-
-! Extra
- | 
- | 
-|}
-
-
-<!--
-Table structure for `webid_auctions`
--->
-
-{| class="wikitable" style="text-align:center;"
-|+'''webid_auctions'''
-|-
-! Type
- | int(32)
- | int(32)
- | varchar(255)
- | varchar(255)
- | varchar(14)
- | text
- | tinytext
- | int(11)
- | int(11)
- | double(16,2)
- | double(16,2)
- | double(16,2)
- | double(16,2)
- | double(16,2)
- | char(1)
- | varchar(7)
- | double(8,2)
- | char(1)
- | tinytext
- | char(1)
- | varchar(14)
- | double(16,2)
- | int(1)
- | tinyint(1)
- | int(11)
- | int(1)
- | int(11)
- | int(11)
- | int(11)
- | enum('y','n','s')
- | tinytext
- | enum('y','n')
- | enum('y','n')
- | enum('y','n')
- | enum('y','n')
- | double(16,2)
- | enum('y','n')
- | enum('y','n')
-|-
-! Null
- | NO
- | YES
- | YES
- | YES
- | YES
- | YES
- | YES
- | YES
- | YES
- | YES
- | YES
- | YES
- | YES
- | YES
- | YES
- | YES
- | NO
- | YES
- | YES
- | YES
- | YES
- | YES
- | YES
- | YES
- | YES
- | YES
- | NO
- | NO
- | NO
- | NO
- | YES
- | NO
- | NO
- | NO
- | NO
- | YES
- | NO
- | NO
-|-
-! Default
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 0.00
- | 0.00
- | 0.00
- | 0.00
- | 0.00
- | 
- | 
- | 0.00
- | 
- | 
- | 
- | 
- | 0.00
- | 0
- | 
- | 
- | 0
- | 0
- | 0
- | 0
- | n
- | 
- | n
- | n
- | n
- | n
- | 0.00
- | n
- | y
-|-
-! Extra
- | auto_increment
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
-|}
-
-
-<!--
-Table structure for `webid_banners`
--->
-
-{| class="wikitable" style="text-align:center;"
-|+'''webid_banners'''
-|-
-! Type
- | int(11)
- | varchar(255)
- | enum('gif','jpg','png','swf')
- | int(11)
- | int(11)
- | varchar(255)
- | varchar(255)
- | varchar(255)
- | int(11)
- | int(11)
- | int(11)
- | int(11)
-|-
-! Null
- | NO
- | YES
- | YES
- | YES
- | YES
- | YES
- | YES
- | YES
- | NO
- | NO
- | NO
- | NO
-|-
-! Default
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 0
- | 0
- | 0
- | 0
-|-
-! Extra
- | auto_increment
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
-|}
-
-
-<!--
-Table structure for `webid_bannerscategories`
--->
-
-{| class="wikitable" style="text-align:center;"
-|+'''webid_bannerscategories'''
-|-
-! Type
- | int(11)
- | int(11)
-|-
-! Null
- | NO
- | NO
-|-
-! Default
- | 0
- | 0
-|-
-! Extra
- | 
- | 
-|}
-
-
-<!--
-Table structure for `webid_bannerskeywords`
--->
-
-{| class="wikitable" style="text-align:center;"
-|+'''webid_bannerskeywords'''
-|-
-! Type
- | int(11)
- | varchar(255)
-|-
-! Null
- | NO
- | NO
-|-
-! Default
- | 0
- | 
-|-
-! Extra
- | 
- | 
-|}
-
-
-<!--
-Table structure for `webid_bannersstats`
--->
-
-{| class="wikitable" style="text-align:center;"
-|+'''webid_bannersstats'''
-|-
-! Type
- | int(11)
- | int(11)
- | int(11)
- | int(11)
-|-
-! Null
- | YES
- | YES
- | YES
- | YES
-|-
-! Default
- | 
- | 
- | 
- | 
-|-
-! Extra
- | 
- | 
- | 
- | 
-|}
-
-
-<!--
-Table structure for `webid_bannersusers`
--->
-
-{| class="wikitable" style="text-align:center;"
-|+'''webid_bannersusers'''
-|-
-! Type
- | int(11)
- | varchar(255)
- | varchar(255)
- | varchar(255)
-|-
-! Null
- | NO
- | YES
- | YES
- | YES
-|-
-! Default
- | 
- | 
- | 
- | 
-|-
-! Extra
- | auto_increment
- | 
- | 
- | 
-|}
-
-
-<!--
-Table structure for `webid_bids`
--->
-
-{| class="wikitable" style="text-align:center;"
-|+'''webid_bids'''
-|-
-! Type
- | int(11)
- | int(32)
- | int(32)
- | double(16,2)
- | varchar(14)
- | int(11)
-|-
-! Null
- | NO
- | YES
- | YES
- | YES
- | YES
- | YES
-|-
-! Default
- | 
- | 
- | 
- | 
- | 
- | 0
-|-
-! Extra
- | auto_increment
- | 
- | 
- | 
- | 
- | 
-|}
-
-
-<!--
-Table structure for `webid_categories`
--->
-
-{| class="wikitable" style="text-align:center;"
-|+'''webid_categories'''
-|-
-! Type
- | int(4)
- | int(4)
- | int(8)
- | int(8)
- | int(1)
- | tinytext
- | int(11)
- | int(11)
- | varchar(15)
- | varchar(150)
-|-
-! Null
- | NO
- | YES
- | NO
- | NO
- | NO
- | YES
- | YES
- | YES
- | YES
- | YES
-|-
-! Default
- | 
- | 
- | 
- | 
- | 
- | 
- | 0
- | 0
- | 
- | 
-|-
-! Extra
- | auto_increment
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
-|}
-
-
-<!--
-Table structure for `webid_community`
--->
-
-{| class="wikitable" style="text-align:center;"
-|+'''webid_community'''
-|-
-! Type
- | int(11)
- | varchar(255)
- | int(11)
- | varchar(14)
- | int(11)
- | int(1)
-|-
-! Null
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
-|-
-! Default
- | 
- | 0
- | 0
- | 0
- | 0
- | 1
-|-
-! Extra
- | auto_increment
- | 
- | 
- | 
- | 
- | 
-|}
-
-
-<!--
-Table structure for `webid_comm_messages`
--->
-
-{| class="wikitable" style="text-align:center;"
-|+'''webid_comm_messages'''
-|-
-! Type
- | int(11)
- | int(11)
- | varchar(14)
- | int(11)
- | varchar(255)
- | text
-|-
-! Null
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
-|-
-! Default
- | 
- | 0
- | 
- | 0
- | 
- | 
-|-
-! Extra
- | auto_increment
- | 
- | 
- | 
- | 
- | 
-|}
-
-
-<!--
-Table structure for `webid_counters`
--->
-
-{| class="wikitable" style="text-align:center;"
-|+'''webid_counters'''
-|-
-! Type
- | int(11)
- | int(11)
- | int(11)
- | int(11)
- | int(11)
- | int(11)
-|-
-! Null
- | YES
- | NO
- | YES
- | NO
- | NO
- | NO
-|-
-! Default
- | 0
- | 0
- | 0
- | 0
- | 0
- | 0
-|-
-! Extra
- | 
- | 
- | 
- | 
- | 
- | 
-|}
-
-
-<!--
-Table structure for `webid_countries`
--->
-
-{| class="wikitable" style="text-align:center;"
-|+'''webid_countries'''
-|-
-! Type
- | varchar(40)
-|-
-! Null
- | NO
-|-
-! Default
- | 
-|-
-! Extra
- | 
-|}
-
-
-<!--
-Table structure for `webid_currentaccesses`
--->
-
-{| class="wikitable" style="text-align:center;"
-|+'''webid_currentaccesses'''
-|-
-! Type
- | char(2)
- | char(2)
- | char(4)
- | int(11)
- | int(11)
- | int(11)
-|-
-! Null
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
-|-
-! Default
- | 0
- | 0
- | 0
- | 0
- | 0
- | 0
-|-
-! Extra
- | 
- | 
- | 
- | 
- | 
- | 
-|}
-
-
-<!--
-Table structure for `webid_currentbrowsers`
--->
-
-{| class="wikitable" style="text-align:center;"
-|+'''webid_currentbrowsers'''
-|-
-! Type
- | char(2)
- | varchar(4)
- | varchar(50)
- | int(11)
-|-
-! Null
- | NO
- | NO
- | NO
- | NO
-|-
-! Default
- | 0
- | 0
- | 0
- | 0
-|-
-! Extra
- | 
- | 
- | 
- | 
-|}
-
-
-<!--
-Table structure for `webid_currentplatforms`
--->
-
-{| class="wikitable" style="text-align:center;"
-|+'''webid_currentplatforms'''
-|-
-! Type
- | char(2)
- | varchar(4)
- | varchar(50)
- | int(11)
-|-
-! Null
- | NO
- | NO
- | NO
- | NO
-|-
-! Default
- | 0
- | 0
- | 0
- | 0
-|-
-! Extra
- | 
- | 
- | 
- | 
-|}
-
-
-<!--
-Table structure for `webid_durations`
--->
-
-{| class="wikitable" style="text-align:center;"
-|+'''webid_durations'''
-|-
-! Type
- | int(11)
- | varchar(30)
-|-
-! Null
- | NO
- | YES
-|-
-! Default
- | 0
- | 
-|-
-! Extra
- | 
- | 
-|}
-
-
-<!--
-Table structure for `webid_faqs`
--->
-
-{| class="wikitable" style="text-align:center;"
-|+'''webid_faqs'''
-|-
-! Type
- | int(11)
- | varchar(200)
- | text
- | int(11)
-|-
-! Null
- | NO
- | NO
- | NO
- | NO
-|-
-! Default
- | 
- | 
- | 
- | 0
-|-
-! Extra
- | auto_increment
- | 
- | 
- | 
-|}
-
-
-<!--
-Table structure for `webid_faqscategories`
--->
-
-{| class="wikitable" style="text-align:center;"
-|+'''webid_faqscategories'''
-|-
-! Type
- | int(11)
- | varchar(200)
-|-
-! Null
- | NO
- | NO
-|-
-! Default
- | 
- | 
-|-
-! Extra
- | auto_increment
- | 
-|}
-
-
-<!--
-Table structure for `webid_faqscat_translated`
--->
-
-{| class="wikitable" style="text-align:center;"
-|+'''webid_faqscat_translated'''
-|-
-! Type
- | int(11)
- | char(2)
- | varchar(255)
-|-
-! Null
- | NO
- | NO
- | NO
-|-
-! Default
- | 0
- | 
- | 
-|-
-! Extra
- | 
- | 
- | 
-|}
-
-
-<!--
-Table structure for `webid_faqs_translated`
--->
-
-{| class="wikitable" style="text-align:center;"
-|+'''webid_faqs_translated'''
-|-
-! Type
- | int(11)
- | char(2)
- | varchar(200)
- | text
-|-
-! Null
- | NO
- | NO
- | NO
- | NO
-|-
-! Default
- | 
- | 
- | 
- | 
-|-
-! Extra
- | auto_increment
- | 
- | 
- | 
-|}
-
-
-<!--
-Table structure for `webid_feedbacks`
--->
-
-{| class="wikitable" style="text-align:center;"
-|+'''webid_feedbacks'''
-|-
-! Type
- | int(11)
- | int(32)
- | varchar(20)
- | mediumtext
- | int(2)
- | int(15)
- | int(32)
-|-
-! Null
- | NO
- | YES
- | YES
- | YES
- | YES
- | NO
- | NO
-|-
-! Default
- | 
- | 
- | 
- | 
- | 
- | 
- | 0
-|-
-! Extra
- | auto_increment
- | 
- | 
- | 
- | 
- | 
- | 
-|}
-
-
-<!--
-Table structure for `webid_fees`
--->
-
-{| class="wikitable" style="text-align:center;"
-|+'''webid_fees'''
-|-
-! Type
- | int(5)
- | double(16,2)
- | double(16,2)
- | enum('flat','perc')
- | double(8,2)
- | varchar(15)
-|-
-! Null
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
-|-
-! Default
- | 
- | 0.00
- | 0.00
- | flat
- | 0.00
- | 
-|-
-! Extra
- | auto_increment
- | 
- | 
- | 
- | 
- | 
-|}
-
-
-<!--
-Table structure for `webid_filterwords`
--->
-
-{| class="wikitable" style="text-align:center;"
-|+'''webid_filterwords'''
-|-
-! Type
- | varchar(255)
-|-
-! Null
- | NO
-|-
-! Default
- | 
-|-
-! Extra
- | 
-|}
-
-
-<!--
-Table structure for `webid_gateways`
--->
-
-{| class="wikitable" style="text-align:center;"
-|+'''webid_gateways'''
-|-
-! Type
- | text
- | varchar(50)
- | int(1)
- | int(1)
- | varchar(50)
- | varchar(50)
- | int(1)
- | int(1)
- | varchar(50)
- | int(1)
- | int(1)
- | varchar(50)
- | int(1)
- | int(1)
- | varchar(50)
- | int(1)
- | int(1)
-|-
-! Null
- | YES
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
-|-
-! Default
- | 
- | 
- | 0
- | 0
- | 
- | 
- | 0
- | 0
- | 
- | 0
- | 0
- | 
- | 0
- | 0
- | 
- | 0
- | 0
-|-
-! Extra
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
-|}
-
-
-<!--
-Table structure for `webid_groups`
--->
-
-{| class="wikitable" style="text-align:center;"
-|+'''webid_groups'''
-|-
-! Type
- | int(5)
- | varchar(50)
- | int(1)
- | int(1)
- | int(15)
- | int(15)
-|-
-! Null
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
-|-
-! Default
- | 
- | 
- | 0
- | 0
- | 0
- | 0
-|-
-! Extra
- | auto_increment
- | 
- | 
- | 
- | 
- | 
-|}
-
-
-<!--
-Table structure for `webid_increments`
--->
-
-{| class="wikitable" style="text-align:center;"
-|+'''webid_increments'''
-|-
-! Type
- | int(3)
- | double(16,2)
- | double(16,2)
- | double(16,2)
-|-
-! Null
- | NO
- | YES
- | YES
- | YES
-|-
-! Default
- | 
- | 0.00
- | 0.00
- | 0.00
-|-
-! Extra
- | auto_increment
- | 
- | 
- | 
-|}
-
-
-<!--
-Table structure for `webid_logs`
--->
-
-{| class="wikitable" style="text-align:center;"
-|+'''webid_logs'''
-|-
-! Type
- | int(25)
- | varchar(5)
- | text
- | int(11)
- | int(32)
- | varchar(45)
- | int(11)
-|-
-! Null
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
-|-
-! Default
- | 
- | 
- | 
- | 0
- | 0
- | 
- | 0
-|-
-! Extra
- | auto_increment
- | 
- | 
- | 
- | 
- | 
- | 
-|}
-
-
-<!--
-Table structure for `webid_maintainance`
--->
-
-{| class="wikitable" style="text-align:center;"
-|+'''webid_maintainance'''
-|-
-! Type
- | int(11)
- | enum('y','n')
- | varchar(32)
- | text
-|-
-! Null
- | NO
- | YES
- | YES
- | YES
-|-
-! Default
- | 
- | 
- | 
- | 
-|-
-! Extra
- | auto_increment
- | 
- | 
- | 
-|}
-
-
-<!--
-Table structure for `webid_membertypes`
--->
-
-{| class="wikitable" style="text-align:center;"
-|+'''webid_membertypes'''
-|-
-! Type
- | int(11)
- | int(11)
- | varchar(30)
-|-
-! Null
- | NO
- | NO
- | NO
-|-
-! Default
- | 
- | 0
- | 
-|-
-! Extra
- | auto_increment
- | 
- | 
-|}
-
-
-<!--
-Table structure for `webid_messages`
--->
-
-{| class="wikitable" style="text-align:center;"
-|+'''webid_messages'''
-|-
-! Type
- | int(50)
- | int(25)
- | int(25)
- | varchar(50)
- | varchar(20)
- | text
- | int(1)
- | varchar(50)
- | int(1)
- | int(50)
- | int(15)
- | int(1)
-|-
-! Null
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
-|-
-! Default
- | 
- | 0
- | 0
- | 
- | 
- | 
- | 0
- | 
- | 0
- | 0
- | 0
- | 0
-|-
-! Extra
- | auto_increment
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
-|}
-
-
-<!--
-Table structure for `webid_news`
--->
-
-{| class="wikitable" style="text-align:center;"
-|+'''webid_news'''
-|-
-! Type
- | int(32)
- | varchar(200)
- | longtext
- | int(8)
- | int(1)
-|-
-! Null
- | NO
- | NO
- | NO
- | NO
- | NO
-|-
-! Default
- | 
- | 
- | 
- | 0
- | 0
-|-
-! Extra
- | auto_increment
- | 
- | 
- | 
- | 
-|}
-
-
-<!--
-Table structure for `webid_news_translated`
--->
-
-{| class="wikitable" style="text-align:center;"
-|+'''webid_news_translated'''
-|-
-! Type
- | int(11)
- | char(2)
- | varchar(255)
- | text
-|-
-! Null
- | NO
- | NO
- | NO
- | NO
-|-
-! Default
- | 0
- | 
- | 
- | 
-|-
-! Extra
- | 
- | 
- | 
- | 
-|}
-
-
-<!--
-Table structure for `webid_online`
--->
-
-{| class="wikitable" style="text-align:center;"
-|+'''webid_online'''
-|-
-! Type
- | bigint(21)
- | varchar(32)
- | bigint(21)
-|-
-! Null
- | NO
- | NO
- | NO
-|-
-! Default
- | 
- | 
- | 0
-|-
-! Extra
- | auto_increment
- | 
- | 
-|}
-
-
-<!--
-Table structure for `webid_pendingnotif`
--->
-
-{| class="wikitable" style="text-align:center;"
-|+'''webid_pendingnotif'''
-|-
-! Type
- | int(11)
- | int(11)
- | int(11)
- | text
- | text
- | text
- | varchar(8)
-|-
-! Null
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
-|-
-! Default
- | 
- | 0
- | 0
- | 
- | 
- | 
- | 
-|-
-! Extra
- | auto_increment
- | 
- | 
- | 
- | 
- | 
- | 
-|}
-
-
-<!--
-Table structure for `webid_proxybid`
--->
-
-{| class="wikitable" style="text-align:center;"
-|+'''webid_proxybid'''
-|-
-! Type
- | int(32)
- | int(32)
- | double(16,2)
-|-
-! Null
- | YES
- | YES
- | YES
-|-
-! Default
- | 
- | 
- | 0.00
-|-
-! Extra
- | 
- | 
- | 
-|}
-
-
-<!--
-Table structure for `webid_rates`
--->
-
-{| class="wikitable" style="text-align:center;"
-|+'''webid_rates'''
-|-
-! Type
- | int(11)
- | tinytext
- | tinytext
- | char(3)
-|-
-! Null
- | NO
- | NO
- | NO
- | NO
-|-
-! Default
- | 
- | 
- | 
- | 
-|-
-! Extra
- | auto_increment
- | 
- | 
- | 
-|}
-
-
-<!--
-Table structure for `webid_rememberme`
--->
-
-{| class="wikitable" style="text-align:center;"
-|+'''webid_rememberme'''
-|-
-! Type
- | int(11)
- | char(32)
-|-
-! Null
- | NO
- | NO
-|-
-! Default
- | 0
- | 
-|-
-! Extra
- | 
- | 
-|}
-
-
-<!--
-Table structure for `webid_settings`
--->
-
-{| class="wikitable" style="text-align:center;"
-|+'''webid_settings'''
-|-
-! Type
- | varchar(255)
- | varchar(255)
- | varchar(255)
- | varchar(10)
- | int(1)
- | int(1)
- | int(11)
- | int(1)
- | int(10)
- | int(1)
- | int(11)
- | int(1)
- | varchar(10)
- | varchar(100)
- | int(1)
- | int(1)
- | varchar(255)
- | int(3)
- | int(1)
- | int(11)
- | enum('USA','EUR')
- | text
- | int(1)
- | int(11)
- | int(1)
- | smallint(6)
- | smallint(6)
- | int(11)
- | int(11)
- | int(11)
- | enum('y','n')
- | enum('y','n')
- | enum('y','n')
- | text
- | enum('y','n')
- | text
- | enum('y','n')
- | text
- | varchar(30)
- | char(2)
- | enum('alpha','counter')
- | enum('y','n')
- | text
- | text
- | int(11)
- | enum('always','logged','never')
- | tinytext
- | int(11)
- | enum('y','n')
- | enum('y','n')
- | int(11)
- | int(1)
- | enum('y','n')
- | varchar(255)
- | enum('y','n')
- | int(3)
- | enum('y','n')
- | int(1)
- | enum('y','n')
- | enum('y','n')
- | enum('y','n')
- | int(1)
- | double(16,2)
- | double(16,2)
- | enum('y','n')
- | enum('y','n')
- | enum('y','n')
- | enum('y','n')
- | int(11)
- | int(11)
- | enum('y','n')
- | int(5)
- | int(1)
- | int(11)
- | int(11)
- | enum('y','n')
- | enum('y','n')
- | enum('y','n')
- | text
- | varchar(255)
- | varchar(255)
- | enum('y','n')
- | enum('y','n')
- | enum('y','n')
- | enum('y','n')
- | varchar(40)
- | varchar(40)
- | int(1)
- | int(1)
- | enum('y','n')
- | text
- | enum('y','n')
- | int(3)
- | varchar(255)
- | varchar(255)
- | enum('y','n')
- | text
- | varchar(128)
- | varchar(128)
- | enum('y','n')
- | enum('none','tls','ssl')
- | varchar(128)
- | varchar(128)
- | varchar(128)
- | varchar(128)
- | varchar(128)
-|-
-! Null
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | YES
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
-|-
-! Default
- | 
- | 
- | 
- | 
- | 0
- | 0
- | 0
- | 0
- | 15
- | 0
- | 2
- | 0
- | 
- | 
- | 0
- | 0
- | 
- | 0
- | 0
- | 0
- | EUR
- | 
- | 0
- | 0
- | 1
- | 120
- | 120
- | 0
- | 0
- | 0
- | y
- | y
- | y
- | 
- | y
- | 
- | y
- | 
- | 
- | EN
- | alpha
- | y
- | 
- | 
- | 0
- | always
- | 
- | 0
- | n
- | y
- | 0
- | 1
- | n
- | 
- | n
- | 50
- | n
- | 0
- | y
- | n
- | n
- | 1
- | 25.00
- | 0.00
- | y
- | n
- | n
- | n
- | 120
- | 300
- | y
- | 24
- | 1
- | 468
- | 60
- | y
- | y
- | y
- | 
- | 
- | 
- | y
- | y
- | y
- | y
- | 
- | 
- | 1
- | 1
- | n
- | 
- | y
- | 10
- | 
- | 
- | y
- | 
- | 0
- | 
- | n
- | none
- | 25
- | 
- | 
- | 
- | 
-|-
-! Extra
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
-|}
-
-
-<!--
-Table structure for `webid_statssettings`
--->
-
-{| class="wikitable" style="text-align:center;"
-|+'''webid_statssettings'''
-|-
-! Type
- | enum('y','n')
- | enum('y','n')
- | enum('y','n')
- | enum('y','n')
-|-
-! Null
- | NO
- | NO
- | NO
- | NO
-|-
-! Default
- | y
- | y
- | y
- | y
-|-
-! Extra
- | 
- | 
- | 
- | 
-|}
-
-
-<!--
-Table structure for `webid_tax`
--->
-
-{| class="wikitable" style="text-align:center;"
-|+'''webid_tax'''
-|-
-! Type
- | int(2)
- | varchar(30)
- | double(16,2)
- | text
- | text
- | int(1)
-|-
-! Null
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
-|-
-! Default
- | 
- | 
- | 
- | 
- | 
- | 0
-|-
-! Extra
- | auto_increment
- | 
- | 
- | 
- | 
- | 
-|}
-
-
-<!--
-Table structure for `webid_useraccounts`
--->
-
-{| class="wikitable" style="text-align:center;"
-|+'''webid_useraccounts'''
-|-
-! Type
- | int(11)
- | int(15)
- | int(15)
- | int(15)
- | double(8,2)
- | double(8,2)
- | double(8,2)
- | double(8,2)
- | double(8,2)
- | double(8,2)
- | double(8,2)
- | double(8,2)
- | double(8,2)
- | double(8,2)
- | double(8,2)
- | double(8,2)
- | double(8,2)
- | double(8,2)
- | double(8,2)
- | int(1)
-|-
-! Null
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
-|-
-! Default
- | 
- | 0
- | 0
- | 0
- | 0.00
- | 0.00
- | 0.00
- | 0.00
- | 0.00
- | 0.00
- | 0.00
- | 0.00
- | 0.00
- | 0.00
- | 0.00
- | 0.00
- | 0.00
- | 0.00
- | 
- | 0
-|-
-! Extra
- | auto_increment
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
-|}
-
-
-<!--
-Table structure for `webid_users`
--->
-
-{| class="wikitable" style="text-align:center;"
-|+'''webid_users'''
-|-
-! Type
- | int(32)
- | varchar(20)
- | varchar(60)
- | varchar(5)
- | tinytext
- | tinytext
- | varchar(25)
- | varchar(20)
- | varchar(30)
- | varchar(10)
- | varchar(40)
- | varchar(50)
- | int(15)
- | int(11)
- | int(11)
- | int(8)
- | int(1)
- | int(1)
- | double(16,2)
- | text
- | text
- | enum('one','cum','none')
- | enum('yes','no')
- | enum('html','text')
- | datetime
- | text
- | text
- | enum('y','n')
- | int(3)
- | varchar(50)
- | varchar(50)
- | varchar(50)
- | varchar(50)
- | varchar(50)
- | varchar(50)
- | char(2)
-|-
-! Null
- | NO
- | NO
- | NO
- | YES
- | YES
- | YES
- | YES
- | YES
- | YES
- | YES
- | YES
- | YES
- | YES
- | NO
- | NO
- | YES
- | YES
- | NO
- | NO
- | YES
- | YES
- | NO
- | NO
- | NO
- | NO
- | YES
- | YES
- | NO
- | NO
- | YES
- | YES
- | YES
- | YES
- | YES
- | YES
- | NO
-|-
-! Default
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 0
- | 0
- | 0
- | 0
- | 0
- | 0.00
- | 
- | 
- | one
- | yes
- | html
- | 0000-00-00 00:00:00
- | 
- | 
- | y
- | 0
- | 
- | 
- | 
- | 
- | 
- | 
- | 
-|-
-! Extra
- | auto_increment
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
-|}
-
-
-<!--
-Table structure for `webid_usersips`
--->
-
-{| class="wikitable" style="text-align:center;"
-|+'''webid_usersips'''
-|-
-! Type
- | int(11)
- | int(32)
- | varchar(15)
- | enum('first','after')
- | enum('accept','deny')
-|-
-! Null
- | NO
- | YES
- | YES
- | NO
- | NO
-|-
-! Default
- | 
- | 
- | 
- | first
- | accept
-|-
-! Extra
- | auto_increment
- | 
- | 
- | 
- | 
-|}
-
-
-<!--
-Table structure for `webid_winners`
--->
-
-{| class="wikitable" style="text-align:center;"
-|+'''webid_winners'''
-|-
-! Type
- | int(11)
- | int(32)
- | int(32)
- | int(32)
- | double(16,2)
- | int(15)
- | tinyint(1)
- | tinyint(1)
- | int(11)
- | int(1)
- | int(1)
- | int(1)
- | int(1)
-|-
-! Null
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
- | NO
-|-
-! Default
- | 
- | 0
- | 0
- | 0
- | 0.00
- | 0
- | 0
- | 0
- | 1
- | 0
- | 0
- | 1
- | 0
-|-
-! Extra
- | auto_increment
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
- | 
-|}
+
+
+<div style="page-break-inside: avoid;">
+<table class="wikitable" style="text-align:center;">
+<caption><b>webid_accesseshistoric</b></caption>
+<tr>
+<th>Type
+</th>
+<td>char(2)
+</td>
+<td>char(4)
+</td>
+<td>int(11)
+</td>
+<td>int(11)
+</td>
+<td>int(11)</td></tr>
+<tr>
+<th>Null
+</th>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO</td></tr>
+<tr>
+<th>Default
+</th>
+<td>
+</td>
+<td>
+</td>
+<td>0
+</td>
+<td>0
+</td>
+<td>0</td></tr>
+<tr>
+<th>Extra
+</th>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td /></tr></table></div>
+
+
+
+
+<div style="page-break-inside: avoid;">
+<table class="wikitable" style="text-align:center;">
+<caption><b>webid_accounts</b></caption>
+<tr>
+<th>Type
+</th>
+<td>int(7)
+</td>
+<td>varchar(20)
+</td>
+<td>tinytext
+</td>
+<td>text
+</td>
+<td>varchar(15)
+</td>
+<td>varchar(16)
+</td>
+<td>double(6,2)
+</td>
+<td>int(3)
+</td>
+<td>int(2)
+</td>
+<td>int(2)
+</td>
+<td>int(4)</td></tr>
+<tr>
+<th>Null
+</th>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO</td></tr>
+<tr>
+<th>Default
+</th>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td /></tr>
+<tr>
+<th>Extra
+</th>
+<td>auto_increment
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td /></tr></table></div>
+
+
+
+
+<div style="page-break-inside: avoid;">
+<table class="wikitable" style="text-align:center;">
+<caption><b>webid_adminusers</b></caption>
+<tr>
+<th>Type
+</th>
+<td>int(11)
+</td>
+<td>varchar(32)
+</td>
+<td>varchar(60)
+</td>
+<td>varchar(5)
+</td>
+<td>varchar(8)
+</td>
+<td>varchar(14)
+</td>
+<td>int(2)
+</td>
+<td>text</td></tr>
+<tr>
+<th>Null
+</th>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>YES</td></tr>
+<tr>
+<th>Default
+</th>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>0
+</td>
+<td /></tr>
+<tr>
+<th>Extra
+</th>
+<td>auto_increment
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td /></tr></table></div>
+
+
+
+
+<div style="page-break-inside: avoid;">
+<table class="wikitable" style="text-align:center;">
+<caption><b>webid_auccounter</b></caption>
+<tr>
+<th>Type
+</th>
+<td>int(11)
+</td>
+<td>int(11)</td></tr>
+<tr>
+<th>Null
+</th>
+<td>NO
+</td>
+<td>NO</td></tr>
+<tr>
+<th>Default
+</th>
+<td>0
+</td>
+<td>0</td></tr>
+<tr>
+<th>Extra
+</th>
+<td>
+</td>
+<td /></tr></table></div>
+
+
+
+
+<div style="page-break-inside: avoid;">
+<table class="wikitable" style="text-align:center;">
+<caption><b>webid_auctions</b></caption>
+<tr>
+<th>Type
+</th>
+<td>int(32)
+</td>
+<td>int(32)
+</td>
+<td>varchar(255)
+</td>
+<td>varchar(255)
+</td>
+<td>varchar(14)
+</td>
+<td>text
+</td>
+<td>tinytext
+</td>
+<td>int(11)
+</td>
+<td>int(11)
+</td>
+<td>double(16,2)
+</td>
+<td>double(16,2)
+</td>
+<td>double(16,2)
+</td>
+<td>double(16,2)
+</td>
+<td>double(16,2)
+</td>
+<td>char(1)
+</td>
+<td>varchar(7)
+</td>
+<td>double(8,2)
+</td>
+<td>char(1)
+</td>
+<td>tinytext
+</td>
+<td>char(1)
+</td>
+<td>varchar(14)
+</td>
+<td>double(16,2)
+</td>
+<td>int(1)
+</td>
+<td>tinyint(1)
+</td>
+<td>int(11)
+</td>
+<td>int(1)
+</td>
+<td>int(11)
+</td>
+<td>int(11)
+</td>
+<td>int(11)
+</td>
+<td>enum(&#39;y&#39;,&#39;n&#39;,&#39;s&#39;)
+</td>
+<td>tinytext
+</td>
+<td>enum(&#39;y&#39;,&#39;n&#39;)
+</td>
+<td>enum(&#39;y&#39;,&#39;n&#39;)
+</td>
+<td>enum(&#39;y&#39;,&#39;n&#39;)
+</td>
+<td>enum(&#39;y&#39;,&#39;n&#39;)
+</td>
+<td>double(16,2)
+</td>
+<td>enum(&#39;y&#39;,&#39;n&#39;)
+</td>
+<td>enum(&#39;y&#39;,&#39;n&#39;)</td></tr>
+<tr>
+<th>Null
+</th>
+<td>NO
+</td>
+<td>YES
+</td>
+<td>YES
+</td>
+<td>YES
+</td>
+<td>YES
+</td>
+<td>YES
+</td>
+<td>YES
+</td>
+<td>YES
+</td>
+<td>YES
+</td>
+<td>YES
+</td>
+<td>YES
+</td>
+<td>YES
+</td>
+<td>YES
+</td>
+<td>YES
+</td>
+<td>YES
+</td>
+<td>YES
+</td>
+<td>NO
+</td>
+<td>YES
+</td>
+<td>YES
+</td>
+<td>YES
+</td>
+<td>YES
+</td>
+<td>YES
+</td>
+<td>YES
+</td>
+<td>YES
+</td>
+<td>YES
+</td>
+<td>YES
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>YES
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>YES
+</td>
+<td>NO
+</td>
+<td>NO</td></tr>
+<tr>
+<th>Default
+</th>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>0.00
+</td>
+<td>0.00
+</td>
+<td>0.00
+</td>
+<td>0.00
+</td>
+<td>0.00
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>0.00
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>0.00
+</td>
+<td>0
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>0
+</td>
+<td>0
+</td>
+<td>0
+</td>
+<td>0
+</td>
+<td>n
+</td>
+<td>
+</td>
+<td>n
+</td>
+<td>n
+</td>
+<td>n
+</td>
+<td>n
+</td>
+<td>0.00
+</td>
+<td>n
+</td>
+<td>y</td></tr>
+<tr>
+<th>Extra
+</th>
+<td>auto_increment
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td /></tr></table></div>
+
+
+
+
+<div style="page-break-inside: avoid;">
+<table class="wikitable" style="text-align:center;">
+<caption><b>webid_banners</b></caption>
+<tr>
+<th>Type
+</th>
+<td>int(11)
+</td>
+<td>varchar(255)
+</td>
+<td>enum(&#39;gif&#39;,&#39;jpg&#39;,&#39;png&#39;,&#39;swf&#39;)
+</td>
+<td>int(11)
+</td>
+<td>int(11)
+</td>
+<td>varchar(255)
+</td>
+<td>varchar(255)
+</td>
+<td>varchar(255)
+</td>
+<td>int(11)
+</td>
+<td>int(11)
+</td>
+<td>int(11)
+</td>
+<td>int(11)</td></tr>
+<tr>
+<th>Null
+</th>
+<td>NO
+</td>
+<td>YES
+</td>
+<td>YES
+</td>
+<td>YES
+</td>
+<td>YES
+</td>
+<td>YES
+</td>
+<td>YES
+</td>
+<td>YES
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO</td></tr>
+<tr>
+<th>Default
+</th>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>0
+</td>
+<td>0
+</td>
+<td>0
+</td>
+<td>0</td></tr>
+<tr>
+<th>Extra
+</th>
+<td>auto_increment
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td /></tr></table></div>
+
+
+
+
+<div style="page-break-inside: avoid;">
+<table class="wikitable" style="text-align:center;">
+<caption><b>webid_bannerscategories</b></caption>
+<tr>
+<th>Type
+</th>
+<td>int(11)
+</td>
+<td>int(11)</td></tr>
+<tr>
+<th>Null
+</th>
+<td>NO
+</td>
+<td>NO</td></tr>
+<tr>
+<th>Default
+</th>
+<td>0
+</td>
+<td>0</td></tr>
+<tr>
+<th>Extra
+</th>
+<td>
+</td>
+<td /></tr></table></div>
+
+
+
+
+<div style="page-break-inside: avoid;">
+<table class="wikitable" style="text-align:center;">
+<caption><b>webid_bannerskeywords</b></caption>
+<tr>
+<th>Type
+</th>
+<td>int(11)
+</td>
+<td>varchar(255)</td></tr>
+<tr>
+<th>Null
+</th>
+<td>NO
+</td>
+<td>NO</td></tr>
+<tr>
+<th>Default
+</th>
+<td>0
+</td>
+<td /></tr>
+<tr>
+<th>Extra
+</th>
+<td>
+</td>
+<td /></tr></table></div>
+
+
+
+
+<div style="page-break-inside: avoid;">
+<table class="wikitable" style="text-align:center;">
+<caption><b>webid_bannersstats</b></caption>
+<tr>
+<th>Type
+</th>
+<td>int(11)
+</td>
+<td>int(11)
+</td>
+<td>int(11)
+</td>
+<td>int(11)</td></tr>
+<tr>
+<th>Null
+</th>
+<td>YES
+</td>
+<td>YES
+</td>
+<td>YES
+</td>
+<td>YES</td></tr>
+<tr>
+<th>Default
+</th>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td /></tr>
+<tr>
+<th>Extra
+</th>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td /></tr></table></div>
+
+
+
+
+<div style="page-break-inside: avoid;">
+<table class="wikitable" style="text-align:center;">
+<caption><b>webid_bannersusers</b></caption>
+<tr>
+<th>Type
+</th>
+<td>int(11)
+</td>
+<td>varchar(255)
+</td>
+<td>varchar(255)
+</td>
+<td>varchar(255)</td></tr>
+<tr>
+<th>Null
+</th>
+<td>NO
+</td>
+<td>YES
+</td>
+<td>YES
+</td>
+<td>YES</td></tr>
+<tr>
+<th>Default
+</th>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td /></tr>
+<tr>
+<th>Extra
+</th>
+<td>auto_increment
+</td>
+<td>
+</td>
+<td>
+</td>
+<td /></tr></table></div>
+
+
+
+
+<div style="page-break-inside: avoid;">
+<table class="wikitable" style="text-align:center;">
+<caption><b>webid_bids</b></caption>
+<tr>
+<th>Type
+</th>
+<td>int(11)
+</td>
+<td>int(32)
+</td>
+<td>int(32)
+</td>
+<td>double(16,2)
+</td>
+<td>varchar(14)
+</td>
+<td>int(11)</td></tr>
+<tr>
+<th>Null
+</th>
+<td>NO
+</td>
+<td>YES
+</td>
+<td>YES
+</td>
+<td>YES
+</td>
+<td>YES
+</td>
+<td>YES</td></tr>
+<tr>
+<th>Default
+</th>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>0</td></tr>
+<tr>
+<th>Extra
+</th>
+<td>auto_increment
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td /></tr></table></div>
+
+
+
+
+<div style="page-break-inside: avoid;">
+<table class="wikitable" style="text-align:center;">
+<caption><b>webid_categories</b></caption>
+<tr>
+<th>Type
+</th>
+<td>int(4)
+</td>
+<td>int(4)
+</td>
+<td>int(8)
+</td>
+<td>int(8)
+</td>
+<td>int(1)
+</td>
+<td>tinytext
+</td>
+<td>int(11)
+</td>
+<td>int(11)
+</td>
+<td>varchar(15)
+</td>
+<td>varchar(150)</td></tr>
+<tr>
+<th>Null
+</th>
+<td>NO
+</td>
+<td>YES
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>YES
+</td>
+<td>YES
+</td>
+<td>YES
+</td>
+<td>YES
+</td>
+<td>YES</td></tr>
+<tr>
+<th>Default
+</th>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>0
+</td>
+<td>0
+</td>
+<td>
+</td>
+<td /></tr>
+<tr>
+<th>Extra
+</th>
+<td>auto_increment
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td /></tr></table></div>
+
+
+
+
+<div style="page-break-inside: avoid;">
+<table class="wikitable" style="text-align:center;">
+<caption><b>webid_community</b></caption>
+<tr>
+<th>Type
+</th>
+<td>int(11)
+</td>
+<td>varchar(255)
+</td>
+<td>int(11)
+</td>
+<td>varchar(14)
+</td>
+<td>int(11)
+</td>
+<td>int(1)</td></tr>
+<tr>
+<th>Null
+</th>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO</td></tr>
+<tr>
+<th>Default
+</th>
+<td>
+</td>
+<td>0
+</td>
+<td>0
+</td>
+<td>0
+</td>
+<td>0
+</td>
+<td>1</td></tr>
+<tr>
+<th>Extra
+</th>
+<td>auto_increment
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td /></tr></table></div>
+
+
+
+
+<div style="page-break-inside: avoid;">
+<table class="wikitable" style="text-align:center;">
+<caption><b>webid_comm_messages</b></caption>
+<tr>
+<th>Type
+</th>
+<td>int(11)
+</td>
+<td>int(11)
+</td>
+<td>varchar(14)
+</td>
+<td>int(11)
+</td>
+<td>varchar(255)
+</td>
+<td>text</td></tr>
+<tr>
+<th>Null
+</th>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO</td></tr>
+<tr>
+<th>Default
+</th>
+<td>
+</td>
+<td>0
+</td>
+<td>
+</td>
+<td>0
+</td>
+<td>
+</td>
+<td /></tr>
+<tr>
+<th>Extra
+</th>
+<td>auto_increment
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td /></tr></table></div>
+
+
+
+
+<div style="page-break-inside: avoid;">
+<table class="wikitable" style="text-align:center;">
+<caption><b>webid_counters</b></caption>
+<tr>
+<th>Type
+</th>
+<td>int(11)
+</td>
+<td>int(11)
+</td>
+<td>int(11)
+</td>
+<td>int(11)
+</td>
+<td>int(11)
+</td>
+<td>int(11)</td></tr>
+<tr>
+<th>Null
+</th>
+<td>YES
+</td>
+<td>NO
+</td>
+<td>YES
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO</td></tr>
+<tr>
+<th>Default
+</th>
+<td>0
+</td>
+<td>0
+</td>
+<td>0
+</td>
+<td>0
+</td>
+<td>0
+</td>
+<td>0</td></tr>
+<tr>
+<th>Extra
+</th>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td /></tr></table></div>
+
+
+
+
+<div style="page-break-inside: avoid;">
+<table class="wikitable" style="text-align:center;">
+<caption><b>webid_countries</b></caption>
+<tr>
+<th>Type
+</th>
+<td>varchar(40)</td></tr>
+<tr>
+<th>Null
+</th>
+<td>NO</td></tr>
+<tr>
+<th>Default
+</th>
+<td /></tr>
+<tr>
+<th>Extra
+</th>
+<td /></tr></table></div>
+
+
+
+
+<div style="page-break-inside: avoid;">
+<table class="wikitable" style="text-align:center;">
+<caption><b>webid_currentaccesses</b></caption>
+<tr>
+<th>Type
+</th>
+<td>char(2)
+</td>
+<td>char(2)
+</td>
+<td>char(4)
+</td>
+<td>int(11)
+</td>
+<td>int(11)
+</td>
+<td>int(11)</td></tr>
+<tr>
+<th>Null
+</th>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO</td></tr>
+<tr>
+<th>Default
+</th>
+<td>0
+</td>
+<td>0
+</td>
+<td>0
+</td>
+<td>0
+</td>
+<td>0
+</td>
+<td>0</td></tr>
+<tr>
+<th>Extra
+</th>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td /></tr></table></div>
+
+
+
+
+<div style="page-break-inside: avoid;">
+<table class="wikitable" style="text-align:center;">
+<caption><b>webid_currentbrowsers</b></caption>
+<tr>
+<th>Type
+</th>
+<td>char(2)
+</td>
+<td>varchar(4)
+</td>
+<td>varchar(50)
+</td>
+<td>int(11)</td></tr>
+<tr>
+<th>Null
+</th>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO</td></tr>
+<tr>
+<th>Default
+</th>
+<td>0
+</td>
+<td>0
+</td>
+<td>0
+</td>
+<td>0</td></tr>
+<tr>
+<th>Extra
+</th>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td /></tr></table></div>
+
+
+
+
+<div style="page-break-inside: avoid;">
+<table class="wikitable" style="text-align:center;">
+<caption><b>webid_currentplatforms</b></caption>
+<tr>
+<th>Type
+</th>
+<td>char(2)
+</td>
+<td>varchar(4)
+</td>
+<td>varchar(50)
+</td>
+<td>int(11)</td></tr>
+<tr>
+<th>Null
+</th>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO</td></tr>
+<tr>
+<th>Default
+</th>
+<td>0
+</td>
+<td>0
+</td>
+<td>0
+</td>
+<td>0</td></tr>
+<tr>
+<th>Extra
+</th>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td /></tr></table></div>
+
+
+
+
+<div style="page-break-inside: avoid;">
+<table class="wikitable" style="text-align:center;">
+<caption><b>webid_durations</b></caption>
+<tr>
+<th>Type
+</th>
+<td>int(11)
+</td>
+<td>varchar(30)</td></tr>
+<tr>
+<th>Null
+</th>
+<td>NO
+</td>
+<td>YES</td></tr>
+<tr>
+<th>Default
+</th>
+<td>0
+</td>
+<td /></tr>
+<tr>
+<th>Extra
+</th>
+<td>
+</td>
+<td /></tr></table></div>
+
+
+
+
+<div style="page-break-inside: avoid;">
+<table class="wikitable" style="text-align:center;">
+<caption><b>webid_faqs</b></caption>
+<tr>
+<th>Type
+</th>
+<td>int(11)
+</td>
+<td>varchar(200)
+</td>
+<td>text
+</td>
+<td>int(11)</td></tr>
+<tr>
+<th>Null
+</th>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO</td></tr>
+<tr>
+<th>Default
+</th>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>0</td></tr>
+<tr>
+<th>Extra
+</th>
+<td>auto_increment
+</td>
+<td>
+</td>
+<td>
+</td>
+<td /></tr></table></div>
+
+
+
+
+<div style="page-break-inside: avoid;">
+<table class="wikitable" style="text-align:center;">
+<caption><b>webid_faqscategories</b></caption>
+<tr>
+<th>Type
+</th>
+<td>int(11)
+</td>
+<td>varchar(200)</td></tr>
+<tr>
+<th>Null
+</th>
+<td>NO
+</td>
+<td>NO</td></tr>
+<tr>
+<th>Default
+</th>
+<td>
+</td>
+<td /></tr>
+<tr>
+<th>Extra
+</th>
+<td>auto_increment
+</td>
+<td /></tr></table></div>
+
+
+
+
+<div style="page-break-inside: avoid;">
+<table class="wikitable" style="text-align:center;">
+<caption><b>webid_faqscat_translated</b></caption>
+<tr>
+<th>Type
+</th>
+<td>int(11)
+</td>
+<td>char(2)
+</td>
+<td>varchar(255)</td></tr>
+<tr>
+<th>Null
+</th>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO</td></tr>
+<tr>
+<th>Default
+</th>
+<td>0
+</td>
+<td>
+</td>
+<td /></tr>
+<tr>
+<th>Extra
+</th>
+<td>
+</td>
+<td>
+</td>
+<td /></tr></table></div>
+
+
+
+
+<div style="page-break-inside: avoid;">
+<table class="wikitable" style="text-align:center;">
+<caption><b>webid_faqs_translated</b></caption>
+<tr>
+<th>Type
+</th>
+<td>int(11)
+</td>
+<td>char(2)
+</td>
+<td>varchar(200)
+</td>
+<td>text</td></tr>
+<tr>
+<th>Null
+</th>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO</td></tr>
+<tr>
+<th>Default
+</th>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td /></tr>
+<tr>
+<th>Extra
+</th>
+<td>auto_increment
+</td>
+<td>
+</td>
+<td>
+</td>
+<td /></tr></table></div>
+
+
+
+
+<div style="page-break-inside: avoid;">
+<table class="wikitable" style="text-align:center;">
+<caption><b>webid_feedbacks</b></caption>
+<tr>
+<th>Type
+</th>
+<td>int(11)
+</td>
+<td>int(32)
+</td>
+<td>varchar(20)
+</td>
+<td>mediumtext
+</td>
+<td>int(2)
+</td>
+<td>int(15)
+</td>
+<td>int(32)</td></tr>
+<tr>
+<th>Null
+</th>
+<td>NO
+</td>
+<td>YES
+</td>
+<td>YES
+</td>
+<td>YES
+</td>
+<td>YES
+</td>
+<td>NO
+</td>
+<td>NO</td></tr>
+<tr>
+<th>Default
+</th>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>0</td></tr>
+<tr>
+<th>Extra
+</th>
+<td>auto_increment
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td /></tr></table></div>
+
+
+
+
+<div style="page-break-inside: avoid;">
+<table class="wikitable" style="text-align:center;">
+<caption><b>webid_fees</b></caption>
+<tr>
+<th>Type
+</th>
+<td>int(5)
+</td>
+<td>double(16,2)
+</td>
+<td>double(16,2)
+</td>
+<td>enum(&#39;flat&#39;,&#39;perc&#39;)
+</td>
+<td>double(8,2)
+</td>
+<td>varchar(15)</td></tr>
+<tr>
+<th>Null
+</th>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO</td></tr>
+<tr>
+<th>Default
+</th>
+<td>
+</td>
+<td>0.00
+</td>
+<td>0.00
+</td>
+<td>flat
+</td>
+<td>0.00
+</td>
+<td /></tr>
+<tr>
+<th>Extra
+</th>
+<td>auto_increment
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td /></tr></table></div>
+
+
+
+
+<div style="page-break-inside: avoid;">
+<table class="wikitable" style="text-align:center;">
+<caption><b>webid_filterwords</b></caption>
+<tr>
+<th>Type
+</th>
+<td>varchar(255)</td></tr>
+<tr>
+<th>Null
+</th>
+<td>NO</td></tr>
+<tr>
+<th>Default
+</th>
+<td /></tr>
+<tr>
+<th>Extra
+</th>
+<td /></tr></table></div>
+
+
+
+
+<div style="page-break-inside: avoid;">
+<table class="wikitable" style="text-align:center;">
+<caption><b>webid_gateways</b></caption>
+<tr>
+<th>Type
+</th>
+<td>text
+</td>
+<td>varchar(50)
+</td>
+<td>int(1)
+</td>
+<td>int(1)
+</td>
+<td>varchar(50)
+</td>
+<td>varchar(50)
+</td>
+<td>int(1)
+</td>
+<td>int(1)
+</td>
+<td>varchar(50)
+</td>
+<td>int(1)
+</td>
+<td>int(1)
+</td>
+<td>varchar(50)
+</td>
+<td>int(1)
+</td>
+<td>int(1)
+</td>
+<td>varchar(50)
+</td>
+<td>int(1)
+</td>
+<td>int(1)</td></tr>
+<tr>
+<th>Null
+</th>
+<td>YES
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO</td></tr>
+<tr>
+<th>Default
+</th>
+<td>
+</td>
+<td>
+</td>
+<td>0
+</td>
+<td>0
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>0
+</td>
+<td>0
+</td>
+<td>
+</td>
+<td>0
+</td>
+<td>0
+</td>
+<td>
+</td>
+<td>0
+</td>
+<td>0
+</td>
+<td>
+</td>
+<td>0
+</td>
+<td>0</td></tr>
+<tr>
+<th>Extra
+</th>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td /></tr></table></div>
+
+
+
+
+<div style="page-break-inside: avoid;">
+<table class="wikitable" style="text-align:center;">
+<caption><b>webid_groups</b></caption>
+<tr>
+<th>Type
+</th>
+<td>int(5)
+</td>
+<td>varchar(50)
+</td>
+<td>int(1)
+</td>
+<td>int(1)
+</td>
+<td>int(15)
+</td>
+<td>int(15)</td></tr>
+<tr>
+<th>Null
+</th>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO</td></tr>
+<tr>
+<th>Default
+</th>
+<td>
+</td>
+<td>
+</td>
+<td>0
+</td>
+<td>0
+</td>
+<td>0
+</td>
+<td>0</td></tr>
+<tr>
+<th>Extra
+</th>
+<td>auto_increment
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td /></tr></table></div>
+
+
+
+
+<div style="page-break-inside: avoid;">
+<table class="wikitable" style="text-align:center;">
+<caption><b>webid_increments</b></caption>
+<tr>
+<th>Type
+</th>
+<td>int(3)
+</td>
+<td>double(16,2)
+</td>
+<td>double(16,2)
+</td>
+<td>double(16,2)</td></tr>
+<tr>
+<th>Null
+</th>
+<td>NO
+</td>
+<td>YES
+</td>
+<td>YES
+</td>
+<td>YES</td></tr>
+<tr>
+<th>Default
+</th>
+<td>
+</td>
+<td>0.00
+</td>
+<td>0.00
+</td>
+<td>0.00</td></tr>
+<tr>
+<th>Extra
+</th>
+<td>auto_increment
+</td>
+<td>
+</td>
+<td>
+</td>
+<td /></tr></table></div>
+
+
+
+
+<div style="page-break-inside: avoid;">
+<table class="wikitable" style="text-align:center;">
+<caption><b>webid_logs</b></caption>
+<tr>
+<th>Type
+</th>
+<td>int(25)
+</td>
+<td>varchar(5)
+</td>
+<td>text
+</td>
+<td>int(11)
+</td>
+<td>int(32)
+</td>
+<td>varchar(45)
+</td>
+<td>int(11)</td></tr>
+<tr>
+<th>Null
+</th>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO</td></tr>
+<tr>
+<th>Default
+</th>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>0
+</td>
+<td>0
+</td>
+<td>
+</td>
+<td>0</td></tr>
+<tr>
+<th>Extra
+</th>
+<td>auto_increment
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td /></tr></table></div>
+
+
+
+
+<div style="page-break-inside: avoid;">
+<table class="wikitable" style="text-align:center;">
+<caption><b>webid_maintainance</b></caption>
+<tr>
+<th>Type
+</th>
+<td>int(11)
+</td>
+<td>enum(&#39;y&#39;,&#39;n&#39;)
+</td>
+<td>varchar(32)
+</td>
+<td>text</td></tr>
+<tr>
+<th>Null
+</th>
+<td>NO
+</td>
+<td>YES
+</td>
+<td>YES
+</td>
+<td>YES</td></tr>
+<tr>
+<th>Default
+</th>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td /></tr>
+<tr>
+<th>Extra
+</th>
+<td>auto_increment
+</td>
+<td>
+</td>
+<td>
+</td>
+<td /></tr></table></div>
+
+
+
+
+<div style="page-break-inside: avoid;">
+<table class="wikitable" style="text-align:center;">
+<caption><b>webid_membertypes</b></caption>
+<tr>
+<th>Type
+</th>
+<td>int(11)
+</td>
+<td>int(11)
+</td>
+<td>varchar(30)</td></tr>
+<tr>
+<th>Null
+</th>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO</td></tr>
+<tr>
+<th>Default
+</th>
+<td>
+</td>
+<td>0
+</td>
+<td /></tr>
+<tr>
+<th>Extra
+</th>
+<td>auto_increment
+</td>
+<td>
+</td>
+<td /></tr></table></div>
+
+
+
+
+<div style="page-break-inside: avoid;">
+<table class="wikitable" style="text-align:center;">
+<caption><b>webid_messages</b></caption>
+<tr>
+<th>Type
+</th>
+<td>int(50)
+</td>
+<td>int(25)
+</td>
+<td>int(25)
+</td>
+<td>varchar(50)
+</td>
+<td>varchar(20)
+</td>
+<td>text
+</td>
+<td>int(1)
+</td>
+<td>varchar(50)
+</td>
+<td>int(1)
+</td>
+<td>int(50)
+</td>
+<td>int(15)
+</td>
+<td>int(1)</td></tr>
+<tr>
+<th>Null
+</th>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO</td></tr>
+<tr>
+<th>Default
+</th>
+<td>
+</td>
+<td>0
+</td>
+<td>0
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>0
+</td>
+<td>
+</td>
+<td>0
+</td>
+<td>0
+</td>
+<td>0
+</td>
+<td>0</td></tr>
+<tr>
+<th>Extra
+</th>
+<td>auto_increment
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td /></tr></table></div>
+
+
+
+
+<div style="page-break-inside: avoid;">
+<table class="wikitable" style="text-align:center;">
+<caption><b>webid_news</b></caption>
+<tr>
+<th>Type
+</th>
+<td>int(32)
+</td>
+<td>varchar(200)
+</td>
+<td>longtext
+</td>
+<td>int(8)
+</td>
+<td>int(1)</td></tr>
+<tr>
+<th>Null
+</th>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO</td></tr>
+<tr>
+<th>Default
+</th>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>0
+</td>
+<td>0</td></tr>
+<tr>
+<th>Extra
+</th>
+<td>auto_increment
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td /></tr></table></div>
+
+
+
+
+<div style="page-break-inside: avoid;">
+<table class="wikitable" style="text-align:center;">
+<caption><b>webid_news_translated</b></caption>
+<tr>
+<th>Type
+</th>
+<td>int(11)
+</td>
+<td>char(2)
+</td>
+<td>varchar(255)
+</td>
+<td>text</td></tr>
+<tr>
+<th>Null
+</th>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO</td></tr>
+<tr>
+<th>Default
+</th>
+<td>0
+</td>
+<td>
+</td>
+<td>
+</td>
+<td /></tr>
+<tr>
+<th>Extra
+</th>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td /></tr></table></div>
+
+
+
+
+<div style="page-break-inside: avoid;">
+<table class="wikitable" style="text-align:center;">
+<caption><b>webid_online</b></caption>
+<tr>
+<th>Type
+</th>
+<td>bigint(21)
+</td>
+<td>varchar(32)
+</td>
+<td>bigint(21)</td></tr>
+<tr>
+<th>Null
+</th>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO</td></tr>
+<tr>
+<th>Default
+</th>
+<td>
+</td>
+<td>
+</td>
+<td>0</td></tr>
+<tr>
+<th>Extra
+</th>
+<td>auto_increment
+</td>
+<td>
+</td>
+<td /></tr></table></div>
+
+
+
+
+<div style="page-break-inside: avoid;">
+<table class="wikitable" style="text-align:center;">
+<caption><b>webid_pendingnotif</b></caption>
+<tr>
+<th>Type
+</th>
+<td>int(11)
+</td>
+<td>int(11)
+</td>
+<td>int(11)
+</td>
+<td>text
+</td>
+<td>text
+</td>
+<td>text
+</td>
+<td>varchar(8)</td></tr>
+<tr>
+<th>Null
+</th>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO</td></tr>
+<tr>
+<th>Default
+</th>
+<td>
+</td>
+<td>0
+</td>
+<td>0
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td /></tr>
+<tr>
+<th>Extra
+</th>
+<td>auto_increment
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td /></tr></table></div>
+
+
+
+
+<div style="page-break-inside: avoid;">
+<table class="wikitable" style="text-align:center;">
+<caption><b>webid_proxybid</b></caption>
+<tr>
+<th>Type
+</th>
+<td>int(32)
+</td>
+<td>int(32)
+</td>
+<td>double(16,2)</td></tr>
+<tr>
+<th>Null
+</th>
+<td>YES
+</td>
+<td>YES
+</td>
+<td>YES</td></tr>
+<tr>
+<th>Default
+</th>
+<td>
+</td>
+<td>
+</td>
+<td>0.00</td></tr>
+<tr>
+<th>Extra
+</th>
+<td>
+</td>
+<td>
+</td>
+<td /></tr></table></div>
+
+
+
+
+<div style="page-break-inside: avoid;">
+<table class="wikitable" style="text-align:center;">
+<caption><b>webid_rates</b></caption>
+<tr>
+<th>Type
+</th>
+<td>int(11)
+</td>
+<td>tinytext
+</td>
+<td>tinytext
+</td>
+<td>char(3)</td></tr>
+<tr>
+<th>Null
+</th>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO</td></tr>
+<tr>
+<th>Default
+</th>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td /></tr>
+<tr>
+<th>Extra
+</th>
+<td>auto_increment
+</td>
+<td>
+</td>
+<td>
+</td>
+<td /></tr></table></div>
+
+
+
+
+<div style="page-break-inside: avoid;">
+<table class="wikitable" style="text-align:center;">
+<caption><b>webid_rememberme</b></caption>
+<tr>
+<th>Type
+</th>
+<td>int(11)
+</td>
+<td>char(32)</td></tr>
+<tr>
+<th>Null
+</th>
+<td>NO
+</td>
+<td>NO</td></tr>
+<tr>
+<th>Default
+</th>
+<td>0
+</td>
+<td /></tr>
+<tr>
+<th>Extra
+</th>
+<td>
+</td>
+<td /></tr></table></div>
+
+
+
+
+<div style="page-break-inside: avoid;">
+<table class="wikitable" style="text-align:center;">
+<caption><b>webid_settings</b></caption>
+<tr>
+<th>Type
+</th>
+<td>varchar(255)
+</td>
+<td>varchar(255)
+</td>
+<td>varchar(255)
+</td>
+<td>varchar(10)
+</td>
+<td>int(1)
+</td>
+<td>int(1)
+</td>
+<td>int(11)
+</td>
+<td>int(1)
+</td>
+<td>int(10)
+</td>
+<td>int(1)
+</td>
+<td>int(11)
+</td>
+<td>int(1)
+</td>
+<td>varchar(10)
+</td>
+<td>varchar(100)
+</td>
+<td>int(1)
+</td>
+<td>int(1)
+</td>
+<td>varchar(255)
+</td>
+<td>int(3)
+</td>
+<td>int(1)
+</td>
+<td>int(11)
+</td>
+<td>enum(&#39;USA&#39;,&#39;EUR&#39;)
+</td>
+<td>text
+</td>
+<td>int(1)
+</td>
+<td>int(11)
+</td>
+<td>int(1)
+</td>
+<td>smallint(6)
+</td>
+<td>smallint(6)
+</td>
+<td>int(11)
+</td>
+<td>int(11)
+</td>
+<td>int(11)
+</td>
+<td>enum(&#39;y&#39;,&#39;n&#39;)
+</td>
+<td>enum(&#39;y&#39;,&#39;n&#39;)
+</td>
+<td>enum(&#39;y&#39;,&#39;n&#39;)
+</td>
+<td>text
+</td>
+<td>enum(&#39;y&#39;,&#39;n&#39;)
+</td>
+<td>text
+</td>
+<td>enum(&#39;y&#39;,&#39;n&#39;)
+</td>
+<td>text
+</td>
+<td>varchar(30)
+</td>
+<td>char(2)
+</td>
+<td>enum(&#39;alpha&#39;,&#39;counter&#39;)
+</td>
+<td>enum(&#39;y&#39;,&#39;n&#39;)
+</td>
+<td>text
+</td>
+<td>text
+</td>
+<td>int(11)
+</td>
+<td>enum(&#39;always&#39;,&#39;logged&#39;,&#39;never&#39;)
+</td>
+<td>tinytext
+</td>
+<td>int(11)
+</td>
+<td>enum(&#39;y&#39;,&#39;n&#39;)
+</td>
+<td>enum(&#39;y&#39;,&#39;n&#39;)
+</td>
+<td>int(11)
+</td>
+<td>int(1)
+</td>
+<td>enum(&#39;y&#39;,&#39;n&#39;)
+</td>
+<td>varchar(255)
+</td>
+<td>enum(&#39;y&#39;,&#39;n&#39;)
+</td>
+<td>int(3)
+</td>
+<td>enum(&#39;y&#39;,&#39;n&#39;)
+</td>
+<td>int(1)
+</td>
+<td>enum(&#39;y&#39;,&#39;n&#39;)
+</td>
+<td>enum(&#39;y&#39;,&#39;n&#39;)
+</td>
+<td>enum(&#39;y&#39;,&#39;n&#39;)
+</td>
+<td>int(1)
+</td>
+<td>double(16,2)
+</td>
+<td>double(16,2)
+</td>
+<td>enum(&#39;y&#39;,&#39;n&#39;)
+</td>
+<td>enum(&#39;y&#39;,&#39;n&#39;)
+</td>
+<td>enum(&#39;y&#39;,&#39;n&#39;)
+</td>
+<td>enum(&#39;y&#39;,&#39;n&#39;)
+</td>
+<td>int(11)
+</td>
+<td>int(11)
+</td>
+<td>enum(&#39;y&#39;,&#39;n&#39;)
+</td>
+<td>int(5)
+</td>
+<td>int(1)
+</td>
+<td>int(11)
+</td>
+<td>int(11)
+</td>
+<td>enum(&#39;y&#39;,&#39;n&#39;)
+</td>
+<td>enum(&#39;y&#39;,&#39;n&#39;)
+</td>
+<td>enum(&#39;y&#39;,&#39;n&#39;)
+</td>
+<td>text
+</td>
+<td>varchar(255)
+</td>
+<td>varchar(255)
+</td>
+<td>enum(&#39;y&#39;,&#39;n&#39;)
+</td>
+<td>enum(&#39;y&#39;,&#39;n&#39;)
+</td>
+<td>enum(&#39;y&#39;,&#39;n&#39;)
+</td>
+<td>enum(&#39;y&#39;,&#39;n&#39;)
+</td>
+<td>varchar(40)
+</td>
+<td>varchar(40)
+</td>
+<td>int(1)
+</td>
+<td>int(1)
+</td>
+<td>enum(&#39;y&#39;,&#39;n&#39;)
+</td>
+<td>text
+</td>
+<td>enum(&#39;y&#39;,&#39;n&#39;)
+</td>
+<td>int(3)
+</td>
+<td>varchar(255)
+</td>
+<td>varchar(255)
+</td>
+<td>enum(&#39;y&#39;,&#39;n&#39;)
+</td>
+<td>text
+</td>
+<td>varchar(128)
+</td>
+<td>varchar(128)
+</td>
+<td>enum(&#39;y&#39;,&#39;n&#39;)
+</td>
+<td>enum(&#39;none&#39;,&#39;tls&#39;,&#39;ssl&#39;)
+</td>
+<td>varchar(128)
+</td>
+<td>varchar(128)
+</td>
+<td>varchar(128)
+</td>
+<td>varchar(128)
+</td>
+<td>varchar(128)</td></tr>
+<tr>
+<th>Null
+</th>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>YES
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO</td></tr>
+<tr>
+<th>Default
+</th>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>0
+</td>
+<td>0
+</td>
+<td>0
+</td>
+<td>0
+</td>
+<td>15
+</td>
+<td>0
+</td>
+<td>2
+</td>
+<td>0
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>0
+</td>
+<td>0
+</td>
+<td>
+</td>
+<td>0
+</td>
+<td>0
+</td>
+<td>0
+</td>
+<td>EUR
+</td>
+<td>
+</td>
+<td>0
+</td>
+<td>0
+</td>
+<td>1
+</td>
+<td>120
+</td>
+<td>120
+</td>
+<td>0
+</td>
+<td>0
+</td>
+<td>0
+</td>
+<td>y
+</td>
+<td>y
+</td>
+<td>y
+</td>
+<td>
+</td>
+<td>y
+</td>
+<td>
+</td>
+<td>y
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>EN
+</td>
+<td>alpha
+</td>
+<td>y
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>0
+</td>
+<td>always
+</td>
+<td>
+</td>
+<td>0
+</td>
+<td>n
+</td>
+<td>y
+</td>
+<td>0
+</td>
+<td>1
+</td>
+<td>n
+</td>
+<td>
+</td>
+<td>n
+</td>
+<td>50
+</td>
+<td>n
+</td>
+<td>0
+</td>
+<td>y
+</td>
+<td>n
+</td>
+<td>n
+</td>
+<td>1
+</td>
+<td>25.00
+</td>
+<td>0.00
+</td>
+<td>y
+</td>
+<td>n
+</td>
+<td>n
+</td>
+<td>n
+</td>
+<td>120
+</td>
+<td>300
+</td>
+<td>y
+</td>
+<td>24
+</td>
+<td>1
+</td>
+<td>468
+</td>
+<td>60
+</td>
+<td>y
+</td>
+<td>y
+</td>
+<td>y
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>y
+</td>
+<td>y
+</td>
+<td>y
+</td>
+<td>y
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>1
+</td>
+<td>1
+</td>
+<td>n
+</td>
+<td>
+</td>
+<td>y
+</td>
+<td>10
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>y
+</td>
+<td>
+</td>
+<td>0
+</td>
+<td>
+</td>
+<td>n
+</td>
+<td>none
+</td>
+<td>25
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td /></tr>
+<tr>
+<th>Extra
+</th>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td /></tr></table></div>
+
+
+
+
+<div style="page-break-inside: avoid;">
+<table class="wikitable" style="text-align:center;">
+<caption><b>webid_statssettings</b></caption>
+<tr>
+<th>Type
+</th>
+<td>enum(&#39;y&#39;,&#39;n&#39;)
+</td>
+<td>enum(&#39;y&#39;,&#39;n&#39;)
+</td>
+<td>enum(&#39;y&#39;,&#39;n&#39;)
+</td>
+<td>enum(&#39;y&#39;,&#39;n&#39;)</td></tr>
+<tr>
+<th>Null
+</th>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO</td></tr>
+<tr>
+<th>Default
+</th>
+<td>y
+</td>
+<td>y
+</td>
+<td>y
+</td>
+<td>y</td></tr>
+<tr>
+<th>Extra
+</th>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td /></tr></table></div>
+
+
+
+
+<div style="page-break-inside: avoid;">
+<table class="wikitable" style="text-align:center;">
+<caption><b>webid_tax</b></caption>
+<tr>
+<th>Type
+</th>
+<td>int(2)
+</td>
+<td>varchar(30)
+</td>
+<td>double(16,2)
+</td>
+<td>text
+</td>
+<td>text
+</td>
+<td>int(1)</td></tr>
+<tr>
+<th>Null
+</th>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO</td></tr>
+<tr>
+<th>Default
+</th>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>0</td></tr>
+<tr>
+<th>Extra
+</th>
+<td>auto_increment
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td /></tr></table></div>
+
+
+
+
+<div style="page-break-inside: avoid;">
+<table class="wikitable" style="text-align:center;">
+<caption><b>webid_useraccounts</b></caption>
+<tr>
+<th>Type
+</th>
+<td>int(11)
+</td>
+<td>int(15)
+</td>
+<td>int(15)
+</td>
+<td>int(15)
+</td>
+<td>double(8,2)
+</td>
+<td>double(8,2)
+</td>
+<td>double(8,2)
+</td>
+<td>double(8,2)
+</td>
+<td>double(8,2)
+</td>
+<td>double(8,2)
+</td>
+<td>double(8,2)
+</td>
+<td>double(8,2)
+</td>
+<td>double(8,2)
+</td>
+<td>double(8,2)
+</td>
+<td>double(8,2)
+</td>
+<td>double(8,2)
+</td>
+<td>double(8,2)
+</td>
+<td>double(8,2)
+</td>
+<td>double(8,2)
+</td>
+<td>int(1)</td></tr>
+<tr>
+<th>Null
+</th>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO</td></tr>
+<tr>
+<th>Default
+</th>
+<td>
+</td>
+<td>0
+</td>
+<td>0
+</td>
+<td>0
+</td>
+<td>0.00
+</td>
+<td>0.00
+</td>
+<td>0.00
+</td>
+<td>0.00
+</td>
+<td>0.00
+</td>
+<td>0.00
+</td>
+<td>0.00
+</td>
+<td>0.00
+</td>
+<td>0.00
+</td>
+<td>0.00
+</td>
+<td>0.00
+</td>
+<td>0.00
+</td>
+<td>0.00
+</td>
+<td>0.00
+</td>
+<td>
+</td>
+<td>0</td></tr>
+<tr>
+<th>Extra
+</th>
+<td>auto_increment
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td /></tr></table></div>
+
+
+
+
+<div style="page-break-inside: avoid;">
+<table class="wikitable" style="text-align:center;">
+<caption><b>webid_users</b></caption>
+<tr>
+<th>Type
+</th>
+<td>int(32)
+</td>
+<td>varchar(20)
+</td>
+<td>varchar(60)
+</td>
+<td>varchar(5)
+</td>
+<td>tinytext
+</td>
+<td>tinytext
+</td>
+<td>varchar(25)
+</td>
+<td>varchar(20)
+</td>
+<td>varchar(30)
+</td>
+<td>varchar(10)
+</td>
+<td>varchar(40)
+</td>
+<td>varchar(50)
+</td>
+<td>int(15)
+</td>
+<td>int(11)
+</td>
+<td>int(11)
+</td>
+<td>int(8)
+</td>
+<td>int(1)
+</td>
+<td>int(1)
+</td>
+<td>double(16,2)
+</td>
+<td>text
+</td>
+<td>text
+</td>
+<td>enum(&#39;one&#39;,&#39;cum&#39;,&#39;none&#39;)
+</td>
+<td>enum(&#39;yes&#39;,&#39;no&#39;)
+</td>
+<td>enum(&#39;html&#39;,&#39;text&#39;)
+</td>
+<td>datetime
+</td>
+<td>text
+</td>
+<td>text
+</td>
+<td>enum(&#39;y&#39;,&#39;n&#39;)
+</td>
+<td>int(3)
+</td>
+<td>varchar(50)
+</td>
+<td>varchar(50)
+</td>
+<td>varchar(50)
+</td>
+<td>varchar(50)
+</td>
+<td>varchar(50)
+</td>
+<td>varchar(50)
+</td>
+<td>char(2)</td></tr>
+<tr>
+<th>Null
+</th>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>YES
+</td>
+<td>YES
+</td>
+<td>YES
+</td>
+<td>YES
+</td>
+<td>YES
+</td>
+<td>YES
+</td>
+<td>YES
+</td>
+<td>YES
+</td>
+<td>YES
+</td>
+<td>YES
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>YES
+</td>
+<td>YES
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>YES
+</td>
+<td>YES
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>YES
+</td>
+<td>YES
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>YES
+</td>
+<td>YES
+</td>
+<td>YES
+</td>
+<td>YES
+</td>
+<td>YES
+</td>
+<td>YES
+</td>
+<td>NO</td></tr>
+<tr>
+<th>Default
+</th>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>0
+</td>
+<td>0
+</td>
+<td>0
+</td>
+<td>0
+</td>
+<td>0
+</td>
+<td>0.00
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>one
+</td>
+<td>yes
+</td>
+<td>html
+</td>
+<td>0000-00-00 00:00:00
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>y
+</td>
+<td>0
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td /></tr>
+<tr>
+<th>Extra
+</th>
+<td>auto_increment
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td /></tr></table></div>
+
+
+
+
+<div style="page-break-inside: avoid;">
+<table class="wikitable" style="text-align:center;">
+<caption><b>webid_usersips</b></caption>
+<tr>
+<th>Type
+</th>
+<td>int(11)
+</td>
+<td>int(32)
+</td>
+<td>varchar(15)
+</td>
+<td>enum(&#39;first&#39;,&#39;after&#39;)
+</td>
+<td>enum(&#39;accept&#39;,&#39;deny&#39;)</td></tr>
+<tr>
+<th>Null
+</th>
+<td>NO
+</td>
+<td>YES
+</td>
+<td>YES
+</td>
+<td>NO
+</td>
+<td>NO</td></tr>
+<tr>
+<th>Default
+</th>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>first
+</td>
+<td>accept</td></tr>
+<tr>
+<th>Extra
+</th>
+<td>auto_increment
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td /></tr></table></div>
+
+
+
+
+<div style="page-break-inside: avoid;">
+<table class="wikitable" style="text-align:center;">
+<caption><b>webid_winners</b></caption>
+<tr>
+<th>Type
+</th>
+<td>int(11)
+</td>
+<td>int(32)
+</td>
+<td>int(32)
+</td>
+<td>int(32)
+</td>
+<td>double(16,2)
+</td>
+<td>int(15)
+</td>
+<td>tinyint(1)
+</td>
+<td>tinyint(1)
+</td>
+<td>int(11)
+</td>
+<td>int(1)
+</td>
+<td>int(1)
+</td>
+<td>int(1)
+</td>
+<td>int(1)</td></tr>
+<tr>
+<th>Null
+</th>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO
+</td>
+<td>NO</td></tr>
+<tr>
+<th>Default
+</th>
+<td>
+</td>
+<td>0
+</td>
+<td>0
+</td>
+<td>0
+</td>
+<td>0.00
+</td>
+<td>0
+</td>
+<td>0
+</td>
+<td>0
+</td>
+<td>1
+</td>
+<td>0
+</td>
+<td>0
+</td>
+<td>1
+</td>
+<td>0</td></tr>
+<tr>
+<th>Extra
+</th>
+<td>auto_increment
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td /></tr></table></div>
