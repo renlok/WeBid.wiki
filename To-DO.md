@@ -22,7 +22,6 @@
 - option for admins to be notified if a user registers that meets curtain criteria
 - **option to report an auction**
 - organise the error log so the same error doesn't show twice
-- admin/viewuserips.php add a warning if user doesn't exist
 
 - http://www.webidsupport.com/forums/showthread.php?8034-Buy-now-only-with-multiple-items-progress
 - http://www.webidsupport.com/forums/showthread.php?7777-WeBid-1-1-1-Fixes-amp-Bug-Fixes/page5
