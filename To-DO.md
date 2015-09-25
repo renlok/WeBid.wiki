@@ -1,11 +1,12 @@
-- Convert all mysql_ to use db class
+- <s>Convert all mysql_ to use db class</s>
 - Add error handler function to db class
 - Convert all admin options that should be change to be stored as bool values
+- Clean up database make every table use a set standard
+- Move buy it now only and bid + buy it now to there own auction type so I can easily sort out the code in the cron and make it much simpler to deal with new auction types
 - look into changing emails, make them editable via admin, do we really need html/text option now?
 - make site work with javascript disabled
 - <s>Give admin a BIG RED WARNING when they set fees but dont set anyway for users to pay</s>
 - clean up membertypes the code for them is horrible
-- Remember language change made while logged out after you log in
 - add more/better anti-spam tools
 - have a method to deal with invoices if auction has been deleted
 - ability to edit gallery in admin
@@ -23,13 +24,9 @@
 - **option to report an auction**
 - organise the error log so the same error doesn't show twice
 
-- http://www.webidsupport.com/forums/showthread.php?8034-Buy-now-only-with-multiple-items-progress
 - http://www.webidsupport.com/forums/showthread.php?7777-WeBid-1-1-1-Fixes-amp-Bug-Fixes/page5
 
 BUGS
 
 2. There is no way to pay multiple invoices at once. Neither is there a way for a seller to send an invoice.
 It is essential that sellers be able to send/update invoices in the event that they combine shipping charges for multiple purchases.
-
-
-CRON is broken does not close BIT auctions correctly
