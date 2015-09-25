@@ -23,6 +23,7 @@
 - option for admins to be notified if a user registers that meets curtain criteria
 - **option to report an auction**
 - organise the error log so the same error doesn't show twice
+- make the email class an extension of the template compile so email template can have full template functionality
 
 - http://www.webidsupport.com/forums/showthread.php?7777-WeBid-1-1-1-Fixes-amp-Bug-Fixes/page5
 
