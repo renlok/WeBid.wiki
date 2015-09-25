@@ -25,8 +25,6 @@
 - organise the error log so the same error doesn't show twice
 - make the email class an extension of the template compile so email template can have full template functionality
 
-- http://www.webidsupport.com/forums/showthread.php?7777-WeBid-1-1-1-Fixes-amp-Bug-Fixes/page5
-
 BUGS
 
 2. There is no way to pay multiple invoices at once. Neither is there a way for a seller to send an invoice.
