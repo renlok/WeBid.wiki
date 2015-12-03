@@ -1,31 +1,33 @@
-- <s>Convert all mysql_ to use db class</s>
+#Todo List#
+
+##Started##
+- SEO friendly URLs - (The basic functions to add this have been added, but not tested)
+
+##Not started##
 - Add error handler function to db class
 - Convert all admin options that should be change to be stored as bool values
 - Clean up database make every table use a set standard
 - Move buy it now only and bid + buy it now to there own auction type so I can easily sort out the code in the cron and make it much simpler to deal with new auction types
 - look into changing emails, make them editable via admin, do we really need html/text option now?
 - make site work with javascript disabled
-- <s>Give admin a BIG RED WARNING when they set fees but dont set anyway for users to pay</s>
 - clean up membertypes the code for them is horrible
 - add more/better anti-spam tools
 - have a method to deal with invoices if auction has been deleted
 - ability to edit gallery in admin
 - ability to add auctions and users in admin
 - make a list of all inputs that should be consistently cleaned and make sure they all are
-- <s>make sure ctime() is used instead of time() when needed - times should be stored in time() format but displayed in ctime()</s>
 - When going to pay for an item and no payment gateways have been setup by buyer dont just give them a blank page (http://www.webidsupport.com/forums/showthread.php?8203-Ok-enough-of-this!)
 - group items you need to pay for by seller + give option to pay for all
 - ability to translate countries (http://www.webidsupport.com/forums/showthread.php?7872-Countries-list-translation&p=39598&viewfull=1#post39598) && move cache file to cache folder no language
 - add option for users to follow other users + get emails each time they add a listing
 - add option for admin to be notified each time something is listed
-- SEO friendly URLs
 - option to edit VAT % in admin (order_print.php)
 - option for admins to be notified if a user registers that meets curtain criteria
 - **option to report an auction**
 - organise the error log so the same error doesn't show twice
 - make the email class an extension of the template compile so email template can have full template functionality
 
-BUGS
-
-2. There is no way to pay multiple invoices at once. Neither is there a way for a seller to send an invoice.
-It is essential that sellers be able to send/update invoices in the event that they combine shipping charges for multiple purchases.
+##Done:##
+- <s>make sure ctime() is used instead of time() when needed - times should be stored in time() format but displayed in ctime()</s>
+- <s>Convert all mysql_ to use db class</s>
+- <s>Give admin a BIG RED WARNING when they set fees but dont set anyway for users to pay</s>
