@@ -2,6 +2,7 @@
 
 ##Started##
 - SEO friendly URLs - (The basic functions to add this have been added, but not tested)
+- have a method to deal with invoices if auction has been deleted - needs testing
 
 ##Not started##
 - Add error handler function to db class
@@ -12,7 +13,6 @@
 - make site work with javascript disabled
 - clean up membertypes the code for them is horrible
 - add more/better anti-spam tools
-- have a method to deal with invoices if auction has been deleted
 - ability to edit gallery in admin
 - ability to add auctions and users in admin
 - make a list of all inputs that should be consistently cleaned and make sure they all are
