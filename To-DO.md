@@ -31,6 +31,7 @@
 - look into changing emails, make them editable via admin, do we really need html/text option now?
 - make site work with javascript disabled
 - make a list of all inputs that should be consistently cleaned and make sure they all are
+- change template system to something like twig (more reliable, more features can extend it better)
 
 ##Done:##
 - <s>make sure ctime() is used instead of time() when needed - times should be stored in time() format but displayed in ctime()</s>
