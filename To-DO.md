@@ -3,6 +3,7 @@
 ##Started##
 - SEO friendly URLs - (The basic functions to add this have been added, but not tested)
 - have a method to deal with invoices if auction has been deleted - needs testing
+- clean up membertypes the code for them is horrible (whats left needs to be moved to its own function)
 
 ##Not started##
 ### Features ###
@@ -29,7 +30,6 @@
 - Move buy it now only and bid + buy it now to there own auction type so I can easily sort out the code in the cron and make it much simpler to deal with new auction types
 - look into changing emails, make them editable via admin, do we really need html/text option now?
 - make site work with javascript disabled
-- clean up membertypes the code for them is horrible
 - make a list of all inputs that should be consistently cleaned and make sure they all are
 
 ##Done:##
