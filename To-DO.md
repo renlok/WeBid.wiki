@@ -1,5 +1,4 @@
 #Todo List#
-Bold items are what is 100% coming to next release
 
 ##Started##
 - SEO friendly URLs - (The basic functions to add this have been added, but not tested)
