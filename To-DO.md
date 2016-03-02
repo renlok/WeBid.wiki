@@ -1,4 +1,5 @@
 #Todo List#
+Bold items are what is 100% coming to next release
 
 ##Started##
 - SEO friendly URLs - (The basic functions to add this have been added, but not tested)
@@ -13,8 +14,8 @@
 - add more/better anti-spam tools
 - ability to edit gallery in admin
 - ability to add auctions and users in admin
-- When going to pay for an item and no payment gateways have been setup by buyer dont just give them a blank page (http://www.webidsupport.com/forums/showthread.php?8203-Ok-enough-of-this!)
-- group items you need to pay for by seller + give option to pay for all
+- **When going to pay for an item and no payment gateways have been setup by buyer dont just give them a blank page (http://www.webidsupport.com/forums/showthread.php?8203-Ok-enough-of-this!)**
+- **group items you need to pay for by seller + give option to pay for all**
 - ability to translate countries (http://www.webidsupport.com/forums/showthread.php?7872-Countries-list-translation&p=39598&viewfull=1#post39598) && move cache file to cache folder no language
 - add option for users to follow other users + get emails each time they add a listing
 - add option for admin to be notified each time something is listed
