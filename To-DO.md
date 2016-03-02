@@ -4,6 +4,9 @@
 - SEO friendly URLs - (The basic functions to add this have been added, but not tested)
 - have a method to deal with invoices if auction has been deleted - needs testing
 - clean up membertypes the code for them is horrible (whats left needs to be moved to its own function)
+- **Better organise the file structure, especially the include folder**
+- **Convert all admin options that should be change to be stored as bool values**
+- **Clean up database make every table use a set standard**
 
 ##Not started##
 ### Features ###
@@ -19,20 +22,17 @@
 - option for admins to be notified if a user registers that meets curtain criteria
 - **option to report an auction**
 - organise the error log so the same error doesn't show twice
-- make the email class an extension of the template compile so email template can have full template functionality
+- make the email class an extension of the template compile so email template can have full template functionality (probably not worth doing until the template system is overhaulled)
 
 ### Cleanup ###
 - **Add error handler function to db class**
-- **Convert all admin options that should be change to be stored as bool values**
-- **Clean up database make every table use a set standard**
 - **Make sure all functions classes comply to [PSR-2 guidelines](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-2-coding-style-guide.md)**
-- **Better organise the file structure, especially the include folder**
 - Move buy it now only and bid + buy it now to there own auction type so I can easily sort out the code in the cron and make it much simpler to deal with new auction types
 - look into changing emails, make them editable via admin, do we really need html/text option now?
 - make site work with javascript disabled
 - make a list of all inputs that should be consistently cleaned and make sure they all are
-- change template system to something like twig (more reliable, more features can extend it better)
-- Change the date/times stored in consistant formet use something like carbon to deal with them better
+- change template system to something like twig (more reliable, more features can extend it better) (probably http://dwoo.org/)
+- Change the date/times stored in consistent format use something like carbon to deal with them better
 
 ##Done:##
 - <s>make sure ctime() is used instead of time() when needed - times should be stored in time() format but displayed in ctime()</s>
