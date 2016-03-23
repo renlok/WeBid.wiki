@@ -39,6 +39,7 @@
   - don't bother with this until the template engine has been swapped out as not worth the time right now
 
 ### Cleanup ###
+* Split feedback.php into two pages or move everything into a class so the page can be dealt with better
 * **Add error handler function to db class**
 * **Make sure all functions classes comply to [PSR-2 guidelines](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-2-coding-style-guide.md)**
 * Move buy it now only and bid + buy it now to there own auction type so I can easily sort out the code in the cron and make it much simpler to deal with new auction types
