@@ -21,7 +21,7 @@
 * add more/better anti-spam tools
   - [ ] link to report an auction function
   - [ ] option to ban ips
-  - [ ] option to block registrations by certain email domains
+  - [x] option to block registrations by certain email domains
   - [ ] option to link up with stopforumspam.com
 * ability to edit gallery in admin :small_red_triangle_down: 
 * ability to add auctions and users in admin :small_red_triangle_down: 
