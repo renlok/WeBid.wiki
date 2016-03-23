@@ -25,10 +25,9 @@
   - [ ] option to link up with stopforumspam.com
 * ability to edit gallery in admin :small_red_triangle_down: 
 * ability to add auctions and users in admin :small_red_triangle_down: 
-* **When going to pay for an item and no payment gateways have been setup by buyer don't just give them a blank page (http://www.webidsupport.com/forums/showthread.php?8203-Ok-enough-of-this!)**
 * **group items you need to pay for by seller + give option to pay for all**
   - whole pay system is a mess needs to be cleaned up/completely re-written
-* ability to translate countries (http://www.webidsupport.com/forums/showthread.php?7872-Countries-list-translation&p=39598&viewfull=1#post39598) && move cache file to cache folder no language
+* ability to translate countries [see](http://www.webidsupport.com/forums/showthread.php?7872-Countries-list-translation&p=39598&viewfull=1#post39598) && move cache file to cache folder no language :small_red_triangle_down:
 * add option for users to follow other users + get emails each time they add a listing :small_red_triangle_down: 
 * add option for admin to be notified each time something is listed
 * option to edit VAT % in admin (order_print.php)
@@ -54,3 +53,4 @@
 * <s>make sure ctime() is used instead of time() when needed - times should be stored in time() format but displayed in ctime()</s>
 * <s>Convert all mysql_ to use db class</s>
 * <s>Give admin a BIG RED WARNING when they set fees but dont set anyway for users to pay</s>
+* <s>When going to pay for an item and no payment gateways have been setup by buyer don't just give them a blank page [see](http://www.webidsupport.com/forums/showthread.php?8203-Ok-enough-of-this!)</s>
