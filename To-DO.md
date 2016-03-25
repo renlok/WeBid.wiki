@@ -32,6 +32,7 @@
 * add option for admin to be notified each time something is listed
 * option for admins to be notified if a user registers that meets curtain criteria
 * **option to report an auction**
+* Add moderator queue (auctions and users), link with report auction 
 * organise the error log so the same error doesn't show twice
   - [ ] Add warning on homepage about new errors
   - [ ] Move error log from test file to database
