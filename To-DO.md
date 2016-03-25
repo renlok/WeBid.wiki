@@ -35,7 +35,7 @@
 * Add moderator queue (auctions and users), link with report auction 
 * organise the error log so the same error doesn't show twice
   - [ ] Add warning on homepage about new errors
-  - [ ] Move error log from test file to database
+  - [x] Move error log from test file to database
 * make the email class an extension of the template compile so email template can have full template functionality (probably not worth doing until the template system is overhaulled) :small_red_triangle_down: 
   - don't bother with this until the template engine has been swapped out as not worth the time right now
 
