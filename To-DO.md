@@ -1,6 +1,6 @@
 #Todo List#
 
-- :small_red_triangle_down: Denotes something, that will probably not be included in the upcoming release (but maybe the next one)
+- :small_red_triangle_down: Denotes something low priority
 - **Bolded** items are higher on the priority list
 
 ##Started##
