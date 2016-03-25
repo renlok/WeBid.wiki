@@ -38,7 +38,6 @@
   - [ ] Move error log from test file to database
 * make the email class an extension of the template compile so email template can have full template functionality (probably not worth doing until the template system is overhaulled) :small_red_triangle_down: 
   - don't bother with this until the template engine has been swapped out as not worth the time right now
-* **add pending auction email template**
 
 ### Cleanup ###
 * Split feedback.php into two pages or move everything into a class so the page can be dealt with better
@@ -57,3 +56,4 @@
 * <s>Give admin a BIG RED WARNING when they set fees but dont set anyway for users to pay</s>
 * <s>When going to pay for an item and no payment gateways have been setup by buyer don't just give them a blank page [see](http://www.webidsupport.com/forums/showthread.php?8203-Ok-enough-of-this!)</s>
 * <s>option to edit VAT % in admin (order_print.php)</s>
+* <s>**add pending auction email template**</s>
