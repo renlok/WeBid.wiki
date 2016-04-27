@@ -7,7 +7,7 @@ Must be descriptive of what the variable is for, be all lower case, start with a
 
 1. $auction_data
 2. $feedback_count
-3. $is_buy_it_now_auction
+3. $is_buy_it_now
 
 **Bad Examples:**
 
