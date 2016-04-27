@@ -21,6 +21,8 @@ Must be descriptive of what the function is for, be in camelCase, start with a l
 ### Function parameters
 Function parameters should be named as such that glancing at the first line of the function should tell you exactly what the function does
 
+```function getUserData($username)```
+
 ### Indenting
 Must follow [Allman style](https://en.wikipedia.org/wiki/Indent_style#Allman_style) and tabs should be used instead of spaces.
 
@@ -31,5 +33,3 @@ Capitialise all SQL keywords (SELECT, FROM, VALUES, AS etc.) and leave everythin
 
 ### Strings
 Strings should be quoted with single quotes, never double quotes
-
-```function getUserData($username)```
