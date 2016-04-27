@@ -1,0 +1,35 @@
+The old code base is a mess of random code with no standards future additions must follow these standards as well as re-writing old code must follow these. (Eventually the whole code base will follow these standards)
+
+### Variable Names
+Must be descriptive of what the variable is for, be all lower case, start with a lower case letter and if it contains multiple words each word must be separated by an underscore
+
+**Good Examples:**
+
+1. $auction_data
+2. $feedback_count
+3. $is_buy_it_now_auction
+
+**Bad Examples:**
+
+1. $count (count of what?)
+2. $VALUE (not lower case, also value of what?)
+3. $_name (does not start with lower case letter)
+
+### Function names
+Must be descriptive of what the function is for, be in camelCase, start with a lower case letter and only have one distinct function (only do one thing)
+
+### Function parameters
+Function parameters should be named as such that glancing at the first line of the function should tell you exactly what the function does
+
+### Indenting
+Must follow [Allman style](https://en.wikipedia.org/wiki/Indent_style#Allman_style) and tabs should be used instead of spaces.
+
+Spaces are only acceptable when aligning lines
+
+### SQL formatting
+Capitialise all SQL keywords (SELECT, FROM, VALUES, AS etc.) and leave everything else in the relevant case
+
+### Strings
+Strings should be quoted with single quotes, never double quotes
+
+```function getUserData($username)```
