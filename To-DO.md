@@ -31,7 +31,6 @@
 * add option for users to follow other users + get emails each time they add a listing :small_red_triangle_down: 
 * add option for admin to be notified each time something is listed
 * option for admins to be notified if a user registers that meets curtain criteria
-* **option to report an auction**
 * Add moderator queue (auctions and users), link with report auction 
 * organise the error log so the same error doesn't show twice
   - [ ] Add warning on homepage about new errors
@@ -57,3 +56,4 @@
 * <s>When going to pay for an item and no payment gateways have been setup by buyer don't just give them a blank page [see](http://www.webidsupport.com/forums/showthread.php?8203-Ok-enough-of-this!)</s>
 * <s>option to edit VAT % in admin (order_print.php)</s>
 * <s>**add pending auction email template**</s>
+* <s>**option to report an auction**</s>
