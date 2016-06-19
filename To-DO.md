@@ -24,7 +24,7 @@
   - [x] option to block registrations by certain email domains
   - [ ] option to link up with stopforumspam.com
 * ability to edit gallery in admin :small_red_triangle_down: 
-* ability to add auctions and users in admin :small_red_triangle_down: 
+* ability to add auctions in admin :small_red_triangle_down: 
 * **group items you need to pay for by seller + give option to pay for all**
   - whole pay system is a mess needs to be cleaned up/completely re-written
 * ability to translate countries [see](http://www.webidsupport.com/forums/showthread.php?7872-Countries-list-translation&p=39598&viewfull=1#post39598) && move cache file to cache folder no language :small_red_triangle_down:
@@ -57,3 +57,4 @@
 * <s>option to edit VAT % in admin (order_print.php)</s>
 * <s>**add pending auction email template**</s>
 * <s>**option to report an auction**</s>
+* <s>ability to add auctions and users in admin</s>
