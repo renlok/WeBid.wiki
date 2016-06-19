@@ -57,4 +57,4 @@
 * <s>option to edit VAT % in admin (order_print.php)</s>
 * <s>**add pending auction email template**</s>
 * <s>**option to report an auction**</s>
-* <s>ability to add auctions and users in admin</s>
+* <s>ability to add users in admin</s>
