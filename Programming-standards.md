@@ -29,7 +29,9 @@ Must follow [Allman style](https://en.wikipedia.org/wiki/Indent_style#Allman_sty
 Spaces are only acceptable when aligning lines
 
 ### SQL formatting
-Capitialise all SQL keywords (SELECT, FROM, VALUES, AS etc.) and leave everything else in the relevant case
+Capitialise all SQL keywords (SELECT, FROM, VALUES, AS etc.) and leave everything else in the relevant case.
+
+When the sole purpose of a query is to count the results use sql COUNT(id) instead of php numrows()
 
 ### Strings
 Strings should be quoted with single quotes, never double quotes
