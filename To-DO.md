@@ -14,7 +14,7 @@
   - The rest of this is not that important can probably wait for next release
 * **Convert all admin options that should be change to be stored as bool values**
 * **Clean up database make every table use a set standard**
-  - The rest of this is not that important can probably wait for next release
+* Change the date/times stored in consistent format. Use datetime and should be handled with Date class
 
 ##Not started##
 ### Features ###
@@ -47,7 +47,6 @@
 * make site work with javascript disabled :small_red_triangle_down: 
 * make a list of all inputs that should be consistently cleaned and make sure they all are
 * change template system to something like twig (more reliable, more features can extend it better) (probably http://dwoo.org/) :small_red_triangle_down: 
-* Change the date/times stored in consistent format use something like carbon to deal with them better :small_red_triangle_down: 
 
 ##Done:##
 * <s>make sure ctime() is used instead of time() when needed - times should be stored in time() format but displayed in ctime()</s>
