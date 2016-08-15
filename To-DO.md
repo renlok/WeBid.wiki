@@ -1,5 +1,7 @@
 #Todo List#
 
+General Road map for version 2
+
 - :small_red_triangle_down: Denotes something low priority
 - **Bolded** items are higher on the priority list
 
