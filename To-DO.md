@@ -10,11 +10,10 @@
   - [ ] Write .htaccess code to use SEO links
 * have a method to deal with invoices if auction has been deleted - needs testing
 * clean up membertypes the code for them is horrible (whats left needs to be moved to its own function)
-* **Better organise the file structure, especially the include folder**
-  - The rest of this is not that important can probably wait for next release
+* Better organise the file structure, especially the include folder
 * **Convert all admin options that should be change to be stored as bool values**
 * **Clean up database make every table use a set standard**
-* Change the date/times stored in consistent format. Use datetime and should be handled with Date class
+* **Change the date/times stored in consistent format. Use datetime and should be handled with Date class**
 
 ##Not started##
 ### Features ###
