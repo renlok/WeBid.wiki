@@ -11,7 +11,7 @@ General Road map for version 2
   - [ ] Convert templates use function to generate function
   - [ ] Write .htaccess code to use SEO links
 * have a method to deal with invoices if auction has been deleted - needs testing
-* clean up membertypes the code for them is horrible (whats left needs to be moved to its own function)
+* clean up feedback files, add membertype icon to users file for quick access
 * Better organise the file structure, especially the include folder
 * **Convert all admin options that should be change to be stored as bool values**
 * **Clean up database make every table use a set standard**
@@ -58,3 +58,4 @@ General Road map for version 2
 * <s>**add pending auction email template**</s>
 * <s>**option to report an auction**</s>
 * <s>ability to add users in admin</s>
+* <s>clean up membertypes the code for them is horrible (whats left needs to be moved to its own function)</s>
