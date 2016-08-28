@@ -15,7 +15,6 @@ General Road map for version 2
 * Better organise the file structure, especially the include folder
 * **Convert all admin options that should be change to be stored as bool values**
 * **Clean up database make every table use a set standard**
-* **Change the date/times stored in consistent format. Use datetime and should be handled with Date class**
 
 ##Not started##
 ### Features ###
@@ -60,3 +59,4 @@ General Road map for version 2
 * <s>**option to report an auction**</s>
 * <s>ability to add users in admin</s>
 * <s>clean up membertypes the code for them is horrible (whats left needs to be moved to its own function)</s>
+* <s>**Change the date/times stored in consistent format. Use datetime and should be handled with Date class**</s>
