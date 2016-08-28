@@ -45,9 +45,9 @@ General Road map for version 2
 * **Make sure all functions classes comply to [PSR-2 guidelines](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-2-coding-style-guide.md)**
 * Move buy it now only and bid + buy it now to there own auction type so I can easily sort out the code in the cron and make it much simpler to deal with new auction types
 * look into changing emails, make them editable via admin, do we really need html/text option now? :small_red_triangle_down: 
-* make site work with javascript disabled :small_red_triangle_down: 
 * make a list of all inputs that should be consistently cleaned and make sure they all are
 * change template system to something like twig (more reliable, more features can extend it better) (probably http://dwoo.org/) :small_red_triangle_down: 
+* clean up messages.inc.php. move all admin only string to admin.inc.php and change all old number styles to string ($MSG['something_descriptive'] instead of $MSG['1490'])
 
 ##Done:##
 * <s>make sure ctime() is used instead of time() when needed - times should be stored in time() format but displayed in ctime()</s>
