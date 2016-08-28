@@ -48,6 +48,7 @@ General Road map for version 2
 * make a list of all inputs that should be consistently cleaned and make sure they all are
 * change template system to something like twig (more reliable, more features can extend it better) (probably http://dwoo.org/) :small_red_triangle_down: 
 * clean up messages.inc.php. move all admin only string to admin.inc.php and change all old number styles to string ($MSG['something_descriptive'] instead of $MSG['1490'])
+* move template html that is common between files into its own files and include it with <!-- INCLUDE file_name.tpl -->
 
 ##Done:##
 * <s>make sure ctime() is used instead of time() when needed - times should be stored in time() format but displayed in ctime()</s>
