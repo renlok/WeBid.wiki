@@ -24,9 +24,7 @@ Function parameters should be named as such that glancing at the first line of t
 ```function getUserData($username)```
 
 ### Indenting
-Must follow [Allman style](https://en.wikipedia.org/wiki/Indent_style#Allman_style) and tabs should be used instead of spaces.
-
-Spaces are only acceptable when aligning lines
+Code MUST use an indent of 4 spaces, and MUST NOT use tabs for indenting.
 
 ### SQL formatting
 Capitialise all SQL keywords (SELECT, FROM, VALUES, AS etc.) and leave everything else in the relevant case.
@@ -35,3 +33,5 @@ When the sole purpose of a query is to count the results use sql COUNT(id) inste
 
 ### Strings
 Strings should be quoted with single quotes, never double quotes
+
+For more info review https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-2-coding-style-guide.md
