@@ -25,6 +25,8 @@ General Road map for version 2
   - [ ] option to link up with stopforumspam.com
 * ability to edit gallery in admin :small_red_triangle_down: 
 * ability to add auctions in admin :small_red_triangle_down: 
+* Merge admin and fron-end user accounts to have a single login :small_red_triangle_down: 
+  - Add option for moderator accounts
 * **group items you need to pay for by seller + give option to pay for all**
   - whole pay system is a mess needs to be cleaned up/completely re-written
 * ability to translate countries [see](http://www.webidsupport.com/forums/showthread.php?7872-Countries-list-translation&p=39598&viewfull=1#post39598) && move cache file to cache folder no language :small_red_triangle_down:
